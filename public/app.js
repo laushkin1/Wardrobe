@@ -10,6 +10,56 @@ const categories = {
   outerwear: 'Пиджаки и куртки', bottoms: 'Брюки и джинсы',
   shoes: 'Обувь', accessories: 'Аксессуары',
 };
+const catalogCategoryOrder = new Map(Object.keys(categories).map((category, index) => [category, index]));
+const catalogTypePatterns = {
+  tops: [
+    /лонгсл[иі]в|футболк\p{L}* (?:с длинным рукавом|із довгим рукавом)|\blong[ -]sleeve/u,
+    /футболк|\b(?:t-?shirts?|tees?)\b/,
+    /поло|\bpolos?\b/,
+    /майк|\b(?:tank tops?|singlets?)\b/,
+  ],
+  knitwear: [
+    /(?:термо)?водолаз|термогольф|свитер\p{L}* с высоким воротом|светр\p{L}* із високим коміром|\bturtlenecks?\b/u,
+    /джемпер|свитер|светр|кардиган|\b(?:jumpers?|sweaters?|cardigans?)\b/,
+    /худи|худі|толстовк.*капюшон|\bhoodies?\b/,
+    /свитшот|світшот|толстовк|\bsweatshirts?\b/,
+    /олимпийк|олімпійк|\btrack jackets?\b/,
+    /жилет|\b(?:vests?|waistcoats?)\b/,
+  ],
+  outerwear: [
+    /пиджак|піджак|\bblazers?\b/,
+    /ветровк|вітрівк|\bwindbreakers?\b/,
+    /пуховик|стеган|стьобан|\b(?:puffers?|quilted)\b/,
+    /куртк|бомбер|\b(?:jackets?|bombers?)\b/,
+    /пальто|тренч|\b(?:coats?|trench)\b/,
+  ],
+  bottoms: [
+    /джинс|\bjeans\b/,
+    /карго|\bcargo\b/,
+    /джоггер|джогер|спортивн\p{L}* (?:брюк|штан)|\b(?:joggers?|track pants|sweatpants)\b/u,
+    /брюк|штан|чинос|чінос|\b(?:trousers|pants|chinos)\b/,
+    /шорт|\bshorts\b/,
+    /лег[іи]нс|лосин|\b(?:thermal tights|leggings)\b/,
+  ],
+  shoes: [
+    /кроссов|кросів|\b(?:sneakers?|trainers?)\b/,
+    /ботин|черевик|сапог|чоб[іо]т|\bboots?\b/,
+    /туфл|лофер|\b(?:loafers?|dress shoes)\b/,
+  ],
+  accessories: [
+    /рюкзак|\bbackpacks?\b/,
+    /сумк|сумочк|клатч|\b(?:bags?|crossbody|purses?|totes?|clutches?)\b/,
+    /(?:^|[^\p{L}])очки(?!\p{L})|окуляр|\b(?:glasses|sunglasses|eyewear|spectacles)\b/u,
+    /кепк|бейсболк|шапк|\b(?:caps?|beanies?|hats?)\b/,
+    /галстук|краватк|\bties?\b/,
+    /ремень|ремн|ремін|пояс|\bbelts?\b/,
+    /цеп(?:ь|очк\p{L}*) (?:для|на) джинс|ланцюг\p{L}* (?:для|на) джинс|\b(?:jeans|wallet|pants) chains?\b/u,
+    /перчатк|рукавичк|\bgloves?\b/,
+    /браслет|\bbracelets?\b/,
+    /кольц|каблучк|\brings?\b/,
+    /цеп(?:ь|очк)|ланцю[гж]|чокер|колье|кольє|намист|\b(?:necklaces?|chokers?|chains?)\b/,
+  ],
+};
 const labels = {
   tops: 'Верх', shirts: 'Рубашка', knitwear: 'Трикотаж',
   outerwear: 'Верхний слой', bottoms: 'Низ', shoes: 'Обувь', accessories: 'Аксессуары',
@@ -257,6 +307,35 @@ function normalized(value) {
   return String(value ?? '').toLocaleLowerCase('ru').replace(/ё/g, 'е');
 }
 
+function catalogTypeRank({ category, name }) {
+  const patterns = Object.hasOwn(catalogTypePatterns, category) ? catalogTypePatterns[category] : [];
+  const title = normalized(name);
+  let rank = patterns.length;
+  let firstMatch = Infinity;
+  for (const [index, pattern] of patterns.entries()) {
+    const position = title.search(pattern);
+    if (position >= 0 && position < firstMatch) {
+      firstMatch = position;
+      rank = index;
+    }
+  }
+  return rank;
+}
+
+function sortCatalogGroups(output, alphabetical) {
+  return output.map((item) => ({
+    item,
+    categoryRank: catalogCategoryOrder.get(item.category) ?? catalogCategoryOrder.size,
+    typeRank: catalogTypeRank(item),
+  })).sort((a, b) => {
+    const categoryOrder = alphabetical
+      ? compare(t(categories[a.item.category] || ''), t(categories[b.item.category] || ''))
+      : a.categoryRank - b.categoryRank;
+    return categoryOrder || a.typeRank - b.typeRank
+      || (alphabetical ? compare(itemName(a.item), itemName(b.item)) : 0);
+  }).map(({ item }) => item);
+}
+
 function filteredItems() {
   const query = normalized(filters.search).trim().split(/\s+/).filter(Boolean);
   const output = items.filter((item) => {
@@ -271,9 +350,11 @@ function filteredItems() {
     ].join(' '));
     return query.every((term) => searchable.includes(term));
   });
+  if (filters.sort === 'catalog' || filters.sort === 'category') {
+    return sortCatalogGroups(output, filters.sort === 'category');
+  }
   if (filters.sort === 'new') output.sort((a, b) => compare(b.createdAt || '', a.createdAt || ''));
   if (filters.sort === 'name') output.sort((a, b) => compare(itemName(a), itemName(b)));
-  if (filters.sort === 'category') output.sort((a, b) => compare(t(categories[a.category] || ''), t(categories[b.category] || '')) || compare(itemName(a), itemName(b)));
   if (['size', 'brand'].includes(filters.sort)) output.sort((a, b) => Number(!a[filters.sort]) - Number(!b[filters.sort]) || compare(a[filters.sort] || '', b[filters.sort] || '') || compare(itemName(a), itemName(b)));
   if (filters.sort.startsWith('price')) {
     const direction = filters.sort === 'price-low' ? 1 : -1;
