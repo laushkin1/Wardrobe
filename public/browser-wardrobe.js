@@ -13,7 +13,7 @@ async function recommendationId(itemIds) {
 function savedLooks(base, changes) {
   const publishedIds = new Set(base.looks.map(({ id }) => id));
   const edits = new Map(changes.looks.map((look) => [look.id, look]));
-  const hidden = new Set(changes.dismissedLooks);
+  const hidden = new Set([...base.dismissedLooks, ...changes.dismissedLooks]);
   return [
     ...changes.looks.filter(({ id }) => !publishedIds.has(id)),
     ...base.looks.map((look) => edits.get(look.id) ?? look),

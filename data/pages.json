@@ -1430,38 +1430,6 @@
   ],
   "looks": [
     {
-      "id": "6d891aff-e465-4cb0-b042-117ab09bf495",
-      "name": "Ferzik 2 (Tim Burton)",
-      "notes": "",
-      "itemIds": [
-        "bershka-striped-shirt",
-        "hm-black-chelsea-boots",
-        "hm-black-slim-trousers",
-        "black-epaulette-coat",
-        "open-bat-ring",
-        "plain-black-belt",
-        "charcoal-marbled-bead-bracelet"
-      ],
-      "createdAt": "2026-12-26T22:39:34.825Z",
-      "sourceLanguage": "ru"
-    },
-    {
-      "id": "621ea3ad-46b5-4fa1-be1b-2ef3ba0f900f",
-      "name": "Kostik Look",
-      "notes": "",
-      "itemIds": [
-        "hm-black-chelsea-boots",
-        "adidas-three-stripes-track-pants",
-        "black-epaulette-coat",
-        "fsbn-red-zip",
-        "bershka-eminem",
-        "alberto-brown-leather-belt",
-        "new-era-astros"
-      ],
-      "createdAt": "2026-12-26T22:34:54.120Z",
-      "sourceLanguage": "ru"
-    },
-    {
       "id": "8defd075-69c6-4e77-827b-68abfe867a02",
       "name": "Ferzik Look",
       "notes": "",
@@ -1477,23 +1445,6 @@
         "black-vertical-sling"
       ],
       "createdAt": "2026-12-26T22:30:27.743Z",
-      "sourceLanguage": "ru"
-    },
-    {
-      "id": "a20ea281-041d-4364-adb0-1723cfdd420c",
-      "name": "Чонг Лук",
-      "notes": "",
-      "itemIds": [
-        "hm-black-chelsea-boots",
-        "olive-performance-shorts",
-        "superdry-burgundy-down-jacket",
-        "black-waistcoat",
-        "single-row-spike-choker",
-        "gothic-cross-necklace",
-        "open-bat-ring",
-        "fingerless-training-gloves"
-      ],
-      "createdAt": "2026-12-26T22:21:05.795Z",
       "sourceLanguage": "ru"
     },
     {
@@ -1603,6 +1554,9 @@
   "dismissedLooks": [
     "recommendation-d7c0213b723b4f43ece6cb8a7948468fedb3ca9545589413868acb19fde4b28b",
     "recommendation-3343d82623aa8b431ee97c335a17f45249ec1ad24667e63abf06aa1e265a77a5",
-    "recommendation-d9784bdd0b2c6a7129be7b1bab4654f344267b67335aec3e6bde4f9b6a9ce3bd"
+    "recommendation-d9784bdd0b2c6a7129be7b1bab4654f344267b67335aec3e6bde4f9b6a9ce3bd",
+    "a20ea281-041d-4364-adb0-1723cfdd420c",
+    "6d891aff-e465-4cb0-b042-117ab09bf495",
+    "621ea3ad-46b5-4fa1-be1b-2ef3ba0f900f"
   ]
 }

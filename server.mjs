@@ -536,11 +536,8 @@ async function handleApi(req, res, url) {
         return commit({ ...state, looks });
       }
       const looks = state.looks.filter((entry) => entry !== saved);
-      const nextState = { ...state, looks };
-      if (id.startsWith(recommendationPrefix)) {
-        nextState.dismissedLooks = [...(state.dismissedLooks ?? []), id];
-      }
-      return commit(nextState);
+      const dismissedLooks = [...new Set([...(state.dismissedLooks ?? []), id])];
+      return commit({ ...state, looks, dismissedLooks });
     });
     return sendJson(res, result);
   }
