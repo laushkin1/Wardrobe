@@ -83,7 +83,13 @@ export const studioFronts = {
   "charcoal-marbled-bead-bracelet": "/studio/charcoal-marbled-bead-bracelet-front.jpg",
   "two-strand-spike-jeans-chain": "/studio/two-strand-spike-jeans-chain-front.jpg",
   "three-strand-spike-jeans-chain": "/studio/three-strand-spike-jeans-chain-front.jpg",
-  "open-bat-ring": "/studio/open-bat-ring-front.jpg"
+  "open-bat-ring": "/studio/open-bat-ring-front.jpg",
+  "jolybag-plus-black": "/studio/jolybag-plus-black-front.jpg",
+  "grey-pocket-backpack": "/studio/grey-pocket-backpack-front.jpg",
+  "purple-colorblock-windbreaker": "/studio/purple-colorblock-windbreaker-front.jpg",
+  "fsbn-layered-butterfly-long-sleeve": "/studio/fsbn-layered-butterfly-long-sleeve-front.jpg",
+  "uniqlo-heattech-ultra-warm-leggings": "/studio/uniqlo-heattech-ultra-warm-leggings-front.jpg",
+  "uniqlo-heattech-ultra-warm-turtleneck": "/studio/uniqlo-heattech-ultra-warm-turtleneck-front.jpg"
 };
 
 export const studioBacks = {
@@ -491,5 +497,35 @@ export const studioBacks = {
     "src": "/studio/open-bat-ring-back.jpg",
     "title": "Рельеф крыльев",
     "note": "Студийная визуализация"
+  },
+  "jolybag-plus-black": {
+    "src": "/studio/jolybag-plus-black-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
+  },
+  "grey-pocket-backpack": {
+    "src": "/studio/grey-pocket-backpack-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
+  },
+  "purple-colorblock-windbreaker": {
+    "src": "/studio/purple-colorblock-windbreaker-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
+  },
+  "fsbn-layered-butterfly-long-sleeve": {
+    "src": "/studio/fsbn-layered-butterfly-long-sleeve-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
+  },
+  "uniqlo-heattech-ultra-warm-leggings": {
+    "src": "/studio/uniqlo-heattech-ultra-warm-leggings-back.jpg",
+    "title": "Вид сзади",
+    "note": "Приблизительная визуализация"
+  },
+  "uniqlo-heattech-ultra-warm-turtleneck": {
+    "src": "/studio/uniqlo-heattech-ultra-warm-turtleneck-back.jpg",
+    "title": "Вид сзади",
+    "note": "Приблизительная визуализация"
   }
 };

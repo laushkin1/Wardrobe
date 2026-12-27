@@ -1,6 +1,107 @@
 {
   "items": [
     {
+      "id": "jolybag-plus-black",
+      "name": "Чёрный рюкзак JOLY.BAG PLUS BLACK",
+      "description": "Городской рюкзак из Cordura объёмом 20 л. Мягкая спинка, боковые карманы на молнии и отделение для ноутбука до 17 дюймов. На боковой молнии закреплён серебристый брелок.",
+      "category": "accessories",
+      "color": "Чёрный",
+      "style": [
+        "городской",
+        "повседневный"
+      ],
+      "brand": "JolyBell",
+      "size": "20 L",
+      "price": 101.83,
+      "currency": "EUR",
+      "storeUrl": "https://jolybell.com/product/49",
+      "createdAt": "2026-12-27T14:29:15.677Z"
+    },
+    {
+      "id": "grey-pocket-backpack",
+      "name": "Серый рюкзак с передним карманом",
+      "description": "Рюкзак из серой ткани с тёмными боковинами, широким передним карманом и мягкими регулируемыми лямками.",
+      "category": "accessories",
+      "color": "Серый",
+      "style": [
+        "городской",
+        "повседневный"
+      ],
+      "brand": "",
+      "size": "",
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-27T14:29:15.677Z"
+    },
+    {
+      "id": "purple-colorblock-windbreaker",
+      "name": "Фиолетовая ветровка с контрастными вставками",
+      "description": "Лёгкая ветровка с бирюзовыми и синими вставками, воротником-стойкой и молнией по всей длине. Пояс и манжеты собраны на резинку.",
+      "category": "outerwear",
+      "color": "Фиолетовый / бирюзовый / синий",
+      "style": [
+        "спортивный",
+        "городской"
+      ],
+      "brand": "",
+      "size": "",
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-27T14:29:15.677Z"
+    },
+    {
+      "id": "fsbn-layered-butterfly-long-sleeve",
+      "name": "Двухслойный лонгслив FSBN с бабочкой",
+      "description": "Свободный чёрный лонгслив с контрастными молочными рукавами и небольшим белым принтом спереди. На спине оранжевая бабочка и жёлтые молнии.",
+      "category": "tops",
+      "color": "Чёрный / белый",
+      "style": [
+        "городской",
+        "гранж"
+      ],
+      "brand": "FSBN",
+      "size": "L",
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-27T14:29:15.677Z"
+    },
+    {
+      "id": "uniqlo-heattech-ultra-warm-leggings",
+      "name": "Термолегинсы UNIQLO HEATTECH Ultra Warm",
+      "description": "Чёрные облегающие термолегинсы с широким эластичным поясом. Подходят как нижний слой под брюки в холодную погоду.",
+      "category": "bottoms",
+      "color": "Чёрный",
+      "style": [
+        "повседневный",
+        "спортивный"
+      ],
+      "brand": "UNIQLO",
+      "size": "L",
+      "price": 29.9,
+      "currency": "EUR",
+      "storeUrl": "https://www.uniqlo.com/eu-sk/en/products/E479538-000/00?colorDisplayCode=09",
+      "createdAt": "2026-12-27T14:29:15.677Z"
+    },
+    {
+      "id": "uniqlo-heattech-ultra-warm-turtleneck",
+      "name": "Термоводолазка UNIQLO HEATTECH Ultra Warm",
+      "description": "Чёрная термоводолазка с высоким воротом, длинными рукавами и прямым низом. Облегающий нижний слой для холодной погоды.",
+      "category": "knitwear",
+      "color": "Чёрный",
+      "style": [
+        "повседневный"
+      ],
+      "brand": "UNIQLO",
+      "size": "L",
+      "price": 29.9,
+      "currency": "EUR",
+      "storeUrl": "https://www.uniqlo.com/eu-sk/en/products/E479548-000/00?colorDisplayCode=09",
+      "createdAt": "2026-12-27T14:29:15.677Z"
+    },
+    {
       "id": "angular-black-sunglasses",
       "name": "Чёрные солнцезащитные очки в широкой оправе",
       "category": "accessories",
