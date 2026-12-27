@@ -55,7 +55,7 @@ const catalogTypePatterns = {
     /ремень|ремн|ремін|пояс|\bbelts?\b/,
     /цеп(?:ь|очк\p{L}*) (?:для|на) джинс|ланцюг\p{L}* (?:для|на) джинс|\b(?:jeans|wallet|pants) chains?\b/u,
     /перчатк|рукавичк|\bgloves?\b/,
-    /браслет|\bbracelets?\b/,
+    /браслет|\b(?:chain(?:[ -]link)?[ -]+)?bracelets?\b/,
     /кольц|каблучк|\brings?\b/,
     /цеп(?:ь|очк)|ланцю[гж]|чокер|колье|кольє|намист|\b(?:necklaces?|chokers?|chains?)\b/,
   ],
