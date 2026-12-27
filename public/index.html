@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Личный каталог одежды, готовые сочетания и конструктор образов.">
+  <title>Wardrobe Studio — личный гардероб</title>
+  <link rel="icon" href="/wardrobe-mark.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="К содержанию">К содержанию</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#catalog" data-catalog-home aria-label="Wardrobe Studio — все вещи" data-i18n-label="Wardrobe Studio — все вещи"><span class="brand-mark" aria-hidden="true">W</span><span class="brand-name" lang="en">Wardrobe <small>Studio</small></span></a>
+      <nav class="site-nav" aria-label="Разделы гардероба" data-i18n-label="Разделы гардероба">
+        <a href="#catalog" data-nav="catalog" data-i18n="Каталог">Каталог</a>
+        <a href="#looks" data-nav="looks" data-i18n="Образы">Образы</a>
+      </nav>
+      <div class="header-controls">
+        <select id="language-select" class="language-switch" aria-label="Язык" data-i18n-label="Язык">
+          <option value="ru" lang="ru">Русский</option>
+          <option value="en" lang="en">English</option>
+          <option value="uk" lang="uk">Українська</option>
+        </select>
+        <div class="header-actions">
+          <a href="#import" class="icon-button import-link" data-nav="import" aria-label="Импорт вещей" title="Импорт вещей" data-i18n-label="Импорт вещей" id="header-import"></a>
+          <a href="#builder" class="button button-dark header-build" data-nav="builder"><span id="header-plus"></span><span data-i18n="Собрать образ">Собрать образ</span><span id="draft-count" class="draft-count" hidden></span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <div class="loading" role="status" data-i18n="Открываем гардероб…">Открываем гардероб…</div>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="#catalog" data-catalog-home aria-label="Wardrobe Studio — все вещи" data-i18n-label="Wardrobe Studio — все вещи"><span class="brand-mark" aria-hidden="true">W</span><span class="brand-name" lang="en">Wardrobe <small>Studio</small></span></a>
+    <button id="phone-access" class="text-link" type="button" data-action="phone-access" data-i18n="С телефона" hidden>С телефона</button>
+  </footer>
+  <aside id="draft-tray" class="draft-tray" aria-label="Выбранные вещи" data-i18n-label="Выбранные вещи" hidden></aside>
+  <dialog id="dialog" class="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

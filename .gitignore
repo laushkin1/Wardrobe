@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+/data/state.json
+/data/.state-*
+/data/.import-*/
+/data/media/
+/data/previews/
+Clothing

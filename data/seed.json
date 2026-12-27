@@ -1,0 +1,2470 @@
+[
+  {
+    "id": "angular-black-sunglasses",
+    "name": "Чёрные солнцезащитные очки в широкой оправе",
+    "color": "Чёрный",
+    "description": "Угловатая матовая оправа с прямой верхней линией, дымчатыми линзами и широкими дужками.",
+    "style": [
+      "городской",
+      "повседневный"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4737.JPG",
+        "hash": "1d381ca2252ee41ff59b56d012c481ff18f5e73747d8fcc5c81e19b199db3768"
+      },
+      {
+        "source": "IMG_4738.JPG",
+        "hash": "5a51397ea48c912b4fbd605d508ab1897b833f9e86e0548e840eee80ee40e1be"
+      },
+      {
+        "source": "IMG_4739.JPG",
+        "hash": "7d0449fe02534c22999dfcfceb50a07ed88cc40e11be0223aee419cf6d100b79"
+      },
+      {
+        "source": "IMG_4740.JPG",
+        "hash": "feafc373368fdda400bab54786cbc4998544140960238e5023cdd5586cc9e96c"
+      },
+      {
+        "source": "IMG_4741.JPG",
+        "hash": "79e83048580b8bded323be66fd27308f85b697e147c550a4b569489b05f05dd0"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "wire-frame-glasses",
+    "name": "Очки в тонкой металлической оправе с двойным мостиком",
+    "color": "Графитовый",
+    "description": "Прозрачные прямоугольные линзы со скруглёнными углами, тонкая металлическая оправа с двойным мостиком и регулируемые носоупоры.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4742.JPG",
+        "hash": "17f1338616a221aabf4259ec3c00b2d9978abee84f4af494d874c50cd32ccffa"
+      },
+      {
+        "source": "IMG_4743.JPG",
+        "hash": "6c9888d0095b59090df5dd43065c36128b0633ee8f13b4b0f1e935914da91737"
+      },
+      {
+        "source": "IMG_4744.JPG",
+        "hash": "c6951b59421683a4f8dd72032ac174b313c069fdd46ff152fb7986f423e9d4c0"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "fine-silver-chain",
+    "name": "Тонкая серебристая цепочка",
+    "color": "Серебристый",
+    "description": "Тонкая цепочка на шею с мелкими звеньями и компактной застёжкой. Можно носить отдельно или вместе с более массивной цепью.",
+    "style": [
+      "повседневный",
+      "классический"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "open-circle-necklace",
+    "name": "Цепочка с круглой подвеской",
+    "color": "Серебристый",
+    "description": "Тонкая серебристая цепочка с гладкой подвеской в форме кольца.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4746.JPG",
+        "hash": "93e519362a9053161e9564028aee5cdcbaaf92f2a56e71c733980f091c4709fc"
+      },
+      {
+        "source": "IMG_4749.JPG",
+        "hash": "9ddfa5086c1b1cfdb078e5e7f2c2919cb3e266568980a5d7fc6e9188c80c0e1c"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "gothic-cross-necklace",
+    "name": "Цепочка с готическим крестом",
+    "color": "Серебристый",
+    "description": "Цепочка с декоративными переплетёнными звеньями и рельефным крестом с фигурными концами.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4746.JPG",
+        "hash": "93e519362a9053161e9564028aee5cdcbaaf92f2a56e71c733980f091c4709fc"
+      },
+      {
+        "source": "IMG_4750.JPG",
+        "hash": "1b71b2ef40278d0353fdff431f966cab42728915ba0c65b14ffb1e4d19e4b8ab"
+      },
+      {
+        "source": "IMG_4752.JPG",
+        "hash": "6a43491639141204a607620a52b83f7f27b892df79dc24fd53a7f6af78afd16e"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "plain-cross-necklace",
+    "name": "Цепочка с гладким крестом",
+    "color": "Серебристый",
+    "description": "Серебристая цепочка с плоскими звеньями и гладким крестом с прямыми гранями.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4746.JPG",
+        "hash": "93e519362a9053161e9564028aee5cdcbaaf92f2a56e71c733980f091c4709fc"
+      },
+      {
+        "source": "IMG_4751.JPG",
+        "hash": "bbd1ce5015994d5b7f69df5bb452203fdcd4adbd2a86519365817111a37df63f"
+      },
+      {
+        "source": "IMG_4752.JPG",
+        "hash": "6a43491639141204a607620a52b83f7f27b892df79dc24fd53a7f6af78afd16e"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "chunky-curb-necklace",
+    "name": "Массивная серебристая цепь на шею",
+    "color": "Серебристый",
+    "description": "Короткая цепь с крупными плоскими звеньями и застёжкой-карабином.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4746.JPG",
+        "hash": "93e519362a9053161e9564028aee5cdcbaaf92f2a56e71c733980f091c4709fc"
+      },
+      {
+        "source": "IMG_4747.JPG",
+        "hash": "1b973e191c5a45a5d31ec05880dc3f0838d84d37c38562eac40a0966abbb4c79"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "single-row-spike-choker",
+    "name": "Чёрный чокер с одним рядом шипов",
+    "color": "Чёрный / серебристый",
+    "description": "Узкий чёрный чокер с рядом серебристых конусов, металлическим кольцом и регулируемой пряжкой.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4746.JPG",
+        "hash": "93e519362a9053161e9564028aee5cdcbaaf92f2a56e71c733980f091c4709fc"
+      },
+      {
+        "source": "IMG_4747.JPG",
+        "hash": "1b973e191c5a45a5d31ec05880dc3f0838d84d37c38562eac40a0966abbb4c79"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "double-row-spike-cuff",
+    "name": "Чёрный браслет с двумя рядами шипов",
+    "color": "Чёрный / серебристый",
+    "description": "Широкий браслет на запястье с двумя рядами серебристых шипов и регулируемой пряжкой.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4746.JPG",
+        "hash": "93e519362a9053161e9564028aee5cdcbaaf92f2a56e71c733980f091c4709fc"
+      },
+      {
+        "source": "IMG_4747.JPG",
+        "hash": "1b973e191c5a45a5d31ec05880dc3f0838d84d37c38562eac40a0966abbb4c79"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "silver-curb-bracelet",
+    "name": "Серебристый браслет-цепочка",
+    "color": "Серебристый",
+    "description": "Браслет с плоскими овальными звеньями и небольшой застёжкой-карабином.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4752.JPG",
+        "hash": "6a43491639141204a607620a52b83f7f27b892df79dc24fd53a7f6af78afd16e"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "matte-black-bead-bracelet",
+    "name": "Браслет из матовых чёрных бусин",
+    "color": "Чёрный",
+    "description": "Круглые чёрные бусины с пористой поверхностью и небольшая тёмная вставка.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4752.JPG",
+        "hash": "6a43491639141204a607620a52b83f7f27b892df79dc24fd53a7f6af78afd16e"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "white-marbled-bead-bracelet",
+    "name": "Браслет из белых бусин с мраморным узором",
+    "color": "Белый / серый",
+    "description": "Молочно-белые бусины с дымчатыми серыми прожилками и короткая тёмная вставка.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4752.JPG",
+        "hash": "6a43491639141204a607620a52b83f7f27b892df79dc24fd53a7f6af78afd16e"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "charcoal-marbled-bead-bracelet",
+    "name": "Браслет из тёмных бусин с мраморным узором",
+    "color": "Чёрный / серый",
+    "description": "Тёмные круглые бусины с серыми разводами и гладкая металлическая вставка.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4745.JPG",
+        "hash": "02d69626eef012c3ea853ef2a24e292e3df5f9f7fe058b82dadd94ab49a7e56c"
+      },
+      {
+        "source": "IMG_4752.JPG",
+        "hash": "6a43491639141204a607620a52b83f7f27b892df79dc24fd53a7f6af78afd16e"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "two-strand-spike-jeans-chain",
+    "name": "Двухрядная цепь на джинсы с подвесками-шипами",
+    "color": "Серебристый",
+    "description": "Два ряда на общих карабинах для шлёвок. На короткой цепочке много вытянутых подвесок, а на длинной — крупные овальные звенья и небольшие шипы.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4753.JPG",
+        "hash": "50b7475a1dcb81acc8e83d65f5e6d135693356c14ea0c03f4c9fbbd4f4388f39"
+      },
+      {
+        "source": "IMG_4754.JPG",
+        "hash": "760063635be99bb94f7a14c051931787beeefbff25f5835b9f645dc782584755"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "three-strand-spike-jeans-chain",
+    "name": "Трёхрядная цепь на джинсы с карабинами",
+    "color": "Серебристый",
+    "description": "Три цепочки на общих карабинах. Верхний ряд состоит из крупных звеньев с небольшими шипами, два нижних — из тонких звеньев.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4755.JPG",
+        "hash": "607b3ee1fa4a3e527f67c2bff987c0589f8f9bf19bb018c9d9f18514b8e773b4"
+      },
+      {
+        "source": "IMG_4756.JPG",
+        "hash": "f773d0d443bd3eb9f94a67c25788020568f24b1e7dff3961b5d8d9e46c16af08"
+      },
+      {
+        "source": "IMG_4757.JPG",
+        "hash": "6ad2c95662a735d1d96242c7fc42b4c97988c5b6926121360025763f7989cb92"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "open-bat-ring",
+    "name": "Разомкнутое кольцо «Летучая мышь»",
+    "color": "Тёмно-серебристый",
+    "description": "Кольцо с разомкнутой шинкой. Рельефная летучая мышь обхватывает палец крыльями с сетчатой фактурой.",
+    "style": [
+      "городской",
+      "гранж"
+    ],
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4760.JPG",
+        "hash": "190a08cc735eb4001b46ff7936bedd86de5af400bf56ad4ba024972a34362d5c"
+      },
+      {
+        "source": "IMG_4761.JPG",
+        "hash": "17f09edc87f2c43bb1426a8ed9ebd2cbb8b822a5d8a0e7bedc8060f913be379a"
+      },
+      {
+        "source": "IMG_4762.JPG",
+        "hash": "849c2eb838e64b90fd6cd4af0047bac86d14f721991b4ea1a3db92fc0b3ededa"
+      },
+      {
+        "source": "IMG_4763.JPG",
+        "hash": "5a274a847174c092cfe2487e7746ce887a5734c6b27ace4464c3f3d12e7bccc1"
+      },
+      {
+        "source": "IMG_4764.JPG",
+        "hash": "7a6169cbd2b8b99c3dca45e1b351263681d431ba522f8cdd793e7c218eecd9c8"
+      }
+    ],
+    "createdAt": "2026-12-26T19:39:21.013Z"
+  },
+  {
+    "id": "landrover-hiking-shoes",
+    "name": "Трекинговые кроссовки Landrover",
+    "category": "shoes",
+    "brand": "Landrover",
+    "size": "EU 43",
+    "color": "Чёрный / бежевый",
+    "description": "Низкие трекинговые кроссовки Landrover 13116009 с текстильными вставками, быстрой шнуровкой и бежевой подошвой с глубоким протектором.",
+    "style": [
+      "спортивный",
+      "повседневный"
+    ],
+    "price": 49.99,
+    "currency": "EUR",
+    "storeUrl": "https://www.deichmann.com/sk-sk/p/landrover-nizka-obuv-bezova-158850",
+    "photos": [
+      {
+        "source": "IMG_4705.JPG",
+        "hash": "b56f1776c927f1eb17748e4b6b3a1b5a38b9e0876af66394b6e937f27b022451"
+      },
+      {
+        "source": "IMG_4706.JPG",
+        "hash": "f819a8e8ea20a1938e1724219fb2e715872cbe6258104c90748249fa7a094467"
+      },
+      {
+        "source": "IMG_4707.JPG",
+        "hash": "073fe251b4484d6e11321ad9e5eb1c307011576fe273c11800f5278502e56684"
+      },
+      {
+        "source": "IMG_4708.JPG",
+        "hash": "3c742e1145a13f221fa805d252d7613938fafc9a6280eebca2b465f68a0aa09f"
+      },
+      {
+        "source": "IMG_4709.JPG",
+        "hash": "f6ed89fc26e4150e395b7e1ebabe747f5e97288ff9fdcda97f6c25dc6e6e72fa"
+      },
+      {
+        "source": "IMG_4710.JPG",
+        "hash": "3dc8e1e8f64d5acc42e3a61799ff0ca9fe98e306bc3ea781b1f47698fba8adfc"
+      },
+      {
+        "source": "IMG_4711.JPG",
+        "hash": "31baae4499e8ab1675fe5a7d40d7b474e542125f232312a4b8cefabae9af27c0"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "alpine-pro-bordon-boots",
+    "name": "Походные ботинки Alpine Pro Bordon",
+    "category": "shoes",
+    "brand": "Alpine Pro",
+    "size": "EU 44",
+    "color": "Чёрный",
+    "description": "Высокие походные ботинки Bordon (MBTD432990R) со шнуровкой, усиленным носком и рельефной подошвой.",
+    "style": [
+      "спортивный",
+      "повседневный"
+    ],
+    "price": 60.95,
+    "currency": "EUR",
+    "storeUrl": "https://www.sportisimo.sk/alpine-pro/bordon/1256426/",
+    "photos": [
+      {
+        "source": "IMG_4712.JPG",
+        "hash": "fec8e35818586f4b1dd2ac37d8e6a6aa803a1ebba2890a25f48dde083a265b8d"
+      },
+      {
+        "source": "IMG_4713.JPG",
+        "hash": "9ed1a8ad16f59136402a6cc5ccf3783c4ef6acb60cf9bb71848ef465a263f5b8"
+      },
+      {
+        "source": "IMG_4714.JPG",
+        "hash": "24b8a6a0382c169dbd2b6dd6bcda849371be432fa5f43cabdc07cfc95c40bff5"
+      },
+      {
+        "source": "IMG_4715.JPG",
+        "hash": "911954fb135671c6ec5e7ac3c2bb697a0722e5d4943636f42b5fd94708fb80f3"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "hm-black-chelsea-boots",
+    "name": "Чёрные ботинки челси H&M",
+    "category": "shoes",
+    "brand": "H&M",
+    "size": "EU 42",
+    "color": "Чёрный",
+    "description": "Гладкие чёрные челси с эластичными боковыми вставками, петельками и невысоким каблуком.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4716.JPG",
+        "hash": "a8365ff7177073fb16b264dbe3c1029691644822409c357cd86023de68077e00"
+      },
+      {
+        "source": "IMG_4717.JPG",
+        "hash": "9903a3283e1988b78aa7d4616fa3cd37619e1be4eb94b7d0317000410dacd972"
+      },
+      {
+        "source": "IMG_4718.JPG",
+        "hash": "51c2f5b4de45c994d9920bc619d34e9e99887d37503de41547a3598c19971f3c"
+      },
+      {
+        "source": "IMG_4719.JPG",
+        "hash": "714bfc2203cfec6f91a4ca0e62cbfe7c0961f6aabadcb487869647c26a699ad3"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "plain-black-belt",
+    "name": "Чёрный ремень с прямоугольной пряжкой",
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Гладкий чёрный ремень с простой прямоугольной пряжкой и держателем для свободного конца.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4722.JPG",
+        "hash": "d159f368ed7218b25c4437cc5ee7d40d1251a3ef5b58307c58f83a11282b5594"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "black-studded-belt",
+    "name": "Чёрный ремень с металлическими заклёпками",
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный / серебристый",
+    "description": "Чёрный ремень с рядами металлических заклёпок и прямоугольной пряжкой.",
+    "style": [
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4723.JPG",
+        "hash": "fdf7fc5d810bed04a41478949c144ffd9e705698eba153d6ff446069e8b44d6f"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "alberto-brown-leather-belt",
+    "name": "Коричневый ремень Alberto",
+    "category": "accessories",
+    "brand": "Alberto",
+    "size": "95 см",
+    "color": "Коричневый",
+    "description": "Фактурный кожаный ремень Alberto 1152 590 с контрастным орнаментом, строчкой по краям и прямоугольной металлической пряжкой.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4724.JPG",
+        "hash": "1ce20b15bdd8c93a86b522118405ef1f3c605fc8bb67034cd021f803580e3b02"
+      },
+      {
+        "source": "IMG_4725.JPG",
+        "hash": "b3cc39c56ceea9e3cc7bfd525dd3afdae43123129b9014be3c81eaf695522b54"
+      },
+      {
+        "source": "IMG_4726.JPG",
+        "hash": "d04d933a3286a7e95729d8fda1502e6fb11910748dd75aa5b70ff82a3a664cda"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "olive-performance-tee",
+    "name": "Оливковая спортивная футболка",
+    "category": "tops",
+    "brand": "",
+    "size": "",
+    "color": "Оливковый",
+    "description": "Лёгкая спортивная футболка с круглым вырезом и небольшим светлым геометрическим знаком на груди. Сочетается с шортами из комплекта.",
+    "style": [
+      "спортивный",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4727.JPG",
+        "hash": "681831a095487ba82c4d9ffc947ce204d1530007cedcefbfff6e01ce42c29828"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "olive-performance-shorts",
+    "name": "Оливковые спортивные шорты",
+    "category": "bottoms",
+    "brand": "",
+    "size": "",
+    "color": "Оливковый",
+    "description": "Лёгкие спортивные шорты с контрастным эластичным поясом, боковыми карманами и перфорированными вставками у нижнего края.",
+    "style": [
+      "спортивный",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4728.JPG",
+        "hash": "be3127662b672bbc76dc8c6c90a2b31aabb6d549033098924f58d5570d052c37"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "fingerless-training-gloves",
+    "name": "Перчатки для тренировок без пальцев",
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Пара коротких тренировочных перчаток без пальцев с липучками и нескользящими точками на ладонях.",
+    "style": [
+      "спортивный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4730.JPG",
+        "hash": "89c3d74b5ca15752d4011710f85371fca4cd0c97a2502231e9aa91ba017e1136"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "matrix-polarized-sunglasses",
+    "name": "Поляризационные очки Matrix",
+    "category": "accessories",
+    "brand": "Matrix",
+    "size": "",
+    "color": "Чёрный / тёмно-серый",
+    "description": "Солнцезащитные очки с прямоугольной чёрной оправой, тёмными поляризационными линзами и маркировкой Cat. 3.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4733.JPG",
+        "hash": "a7cba70b366b146166c742642132eee00ad41286d85d2c76b368e1eb495eff7e"
+      },
+      {
+        "source": "IMG_4734.JPG",
+        "hash": "2733b742964e50de87f82de1ca44d35ab9fe334f615a21bebe2dbf7398259b5b"
+      },
+      {
+        "source": "IMG_4735.JPG",
+        "hash": "da2ba0252d70dea627fbd9c47362358ce73e047dc9850cc1610836549687cd7a"
+      },
+      {
+        "source": "IMG_4736.JPG",
+        "hash": "c5a88cc830fe933c78e2ec1f37a7a6ab86284b37421db522e86d61aac4182809"
+      }
+    ],
+    "createdAt": "2026-12-26T19:10:32.502Z"
+  },
+  {
+    "id": "only-sons-loom-jeans",
+    "name": "Светло-серые джинсы Loom",
+    "category": "bottoms",
+    "brand": "ONLY & SONS",
+    "size": "",
+    "color": "Светло-серый",
+    "description": "Джинсы Loom Slim из светлого денима с потёртостями и застёжкой на пуговицах.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4601.JPG",
+        "hash": "f0039d5e073125391dab0cb56c82a0568fefa9eda8856834af5497f948847ecf"
+      },
+      {
+        "source": "IMG_4603.JPG",
+        "hash": "b28bd78d902356ecc4d6ce5bd8dd092388d14a333ba6c44ef47093bba9d61324"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "icono-navy-pants",
+    "name": "Тёмно-синие брюки на шнурке",
+    "category": "bottoms",
+    "brand": "ICONO",
+    "size": "L",
+    "color": "Тёмно-синий",
+    "description": "Зауженные брюки с эластичным поясом и шнурком.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4604.JPG",
+        "hash": "93277ef48b6f3adfb3ade744c9b6e20615a464569b533c616dc04dd4fa2db6f3"
+      },
+      {
+        "source": "IMG_4605.JPG",
+        "hash": "294aecb1fe196239b177b607bedc834668eb748809a1bf139d872bef5dbde775"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-black-slim-trousers",
+    "name": "Чёрные брюки Slim Fit",
+    "category": "bottoms",
+    "brand": "H&M",
+    "size": "32",
+    "color": "Чёрный",
+    "description": "Однотонные зауженные брюки со шлёвками для ремня.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4606.JPG",
+        "hash": "60448d9fbdfca6307a425a765fb1df9d7d8e5de89921bcabe9ad8963c75b1147"
+      },
+      {
+        "source": "IMG_4607.JPG",
+        "hash": "9db52ea6cb80c4fedd57d8dd19d4de05d9f55111fb99d7c9597fb705ca760893"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "ca-premium-slim-trousers",
+    "name": "Серые брюки Premium Slim",
+    "category": "bottoms",
+    "brand": "C&A",
+    "size": "W33 L32",
+    "color": "Серый",
+    "description": "Серые зауженные брюки из линейки Premium со шлёвками для ремня.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4608.JPG",
+        "hash": "25da0c8f6a354b2c2bc3b9966fe13d568c68e0af4c527bd0d81b0aaf19a2a838"
+      },
+      {
+        "source": "IMG_4609.JPG",
+        "hash": "92b00ae0024d6a46b532594740a188cbebb21d2434215ee6dbf407957ae7adad"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-light-cargo",
+    "name": "Светло-зелёные брюки-карго",
+    "category": "bottoms",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Светлый серо-зелёный",
+    "description": "Нейлоновые карго H&M Regular Fit в светлом серо-зелёном оттенке, с поясом на шнурке, накладными карманами и тёмными молниями.",
+    "style": [
+      "повседневный",
+      "городской",
+      "спортивный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "https://megamarket.ru/catalog/details/sportivnye-bryuki-muzhskie-handm-1131107001-zelenye-s-dostavka-iz-za-rubezha-100050188084/",
+    "photos": [
+      {
+        "source": "IMG_4610.JPG",
+        "hash": "74f3bc3ef3bd60674872fa5ce395cd961e01c14c208d7f037049b8f09d9758d3"
+      },
+      {
+        "source": "IMG_4612.JPG",
+        "hash": "0becead9033025ec38d88c3d9dffb90cd0e4b62cc1f103949eb53c12e3caa152"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "cropp-skater-jeans",
+    "name": "Графитовые джинсы Skater",
+    "category": "bottoms",
+    "brand": "Cropp",
+    "size": "30/32",
+    "color": "Графитовый деним",
+    "description": "Свободные джинсы Skater с высветленным эффектом на тёмном дениме.",
+    "style": [
+      "городской",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4613.JPG",
+        "hash": "673c12fe22cf677da4209c67bdd90e7cb5f36361d6f016d83a18916b6e198c38"
+      },
+      {
+        "source": "IMG_4614.JPG",
+        "hash": "f33b08137f077dfb1cb2733956b8566df1f670b08a6e16f6104a5456d289279d"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "manfinity-frayed-jeans",
+    "name": "Джинсы с бахромой по швам",
+    "category": "bottoms",
+    "brand": "Manfinity",
+    "size": "L",
+    "color": "Чёрный деним",
+    "description": "Джинсы свободного кроя с диагональными необработанными швами на штанинах.",
+    "style": [
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4615.JPG",
+        "hash": "e2dd51fb68cc5e977a9c949655bcbc9eda5cf142933e846426d5aac5f31ff3c0"
+      },
+      {
+        "source": "IMG_4616.JPG",
+        "hash": "16b85890fd7d29abca6281c19538003f3298250e995d46373d3d1cbb3b809b1d"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "ochre-utility-bag",
+    "name": "Охристая сумка с карманами",
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "color": "Охристый",
+    "description": "Текстильная сумка через плечо с накладными карманами и верхней молнией.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4617.JPG",
+        "hash": "a2e9ba4201476e143e2535f905b79883e2e4499181f1ef8477ac2d57043e519e"
+      },
+      {
+        "source": "IMG_4618.JPG",
+        "hash": "38e542568bd7a9d49ff0425f454e64f919b74071971e5e8b193a2fd3a921f66e"
+      },
+      {
+        "source": "IMG_4619.JPG",
+        "hash": "bb498ce94e50eb0565f81d6da48b317ef2294fbe050e02ad599d24d6ee17f4e1"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "black-vertical-sling",
+    "name": "Чёрная нагрудная сумка",
+    "category": "accessories",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Компактная вертикальная сумка с широким ремнём, фастексом и сетчатой спинкой.",
+    "style": [
+      "городской",
+      "спортивный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4620.JPG",
+        "hash": "f66a45b7f7d9ea979182192bb871f65850bd56d7678a98f2bcd296bb91686067"
+      },
+      {
+        "source": "IMG_4621.JPG",
+        "hash": "2355f4fbb5844a176ccd227062cc7371cc9121971f96ec2d5d80ca63b9c13e89"
+      },
+      {
+        "source": "IMG_4622.JPG",
+        "hash": "6be8258131eab8a351b0b9eae51e4b4957af9abc47cc3f8c532004a6e15b1c48"
+      },
+      {
+        "source": "IMG_4623.JPG",
+        "hash": "19cd6a3d7d4684116b72cfa22f55c66eb78e14a1b69273720b6b7abf280a2230"
+      },
+      {
+        "source": "IMG_4624.JPG",
+        "hash": "a04a22c6e8edad2747f47372198def0337be5717cc8818a3ec3079ac09fad0ba"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-olive-shoulder-bag",
+    "name": "Оливковая сумка через плечо",
+    "category": "accessories",
+    "brand": "H&M",
+    "size": "",
+    "color": "Оливковый",
+    "description": "Сумка с двумя наружными карманами на молнии, регулируемым ремнём и внутренним карманом.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": 29.99,
+    "currency": "EUR",
+    "storeUrl": "https://www2.hm.com/de_de/productpage.1328336002.html",
+    "photos": [
+      {
+        "source": "IMG_4625.JPG",
+        "hash": "37601048d1469fc0b740d705894fde0d77e9afe075851f62c09abb89b4c9846b"
+      },
+      {
+        "source": "IMG_4626.JPG",
+        "hash": "cfa9768c65055a442dc57e3b6f916f203d7ec29d33fca70d3ed4a99809637ef9"
+      },
+      {
+        "source": "IMG_4627.JPG",
+        "hash": "9478774d4f27be2f16507c4e6b205a76c91dc7b12f7a438fb0f51576adb3709c"
+      },
+      {
+        "source": "IMG_4630.JPG",
+        "hash": "98c02d211f6c36d600b2839bb078d54eca714088bcc05e9b005a039271c54b68"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "mcl-rust-jumper",
+    "name": "Терракотовый джемпер",
+    "category": "knitwear",
+    "brand": "MCL Denim",
+    "size": "L",
+    "color": "Терракотовый",
+    "description": "Джемпер с круглым вырезом, маленькой эмблемой на груди и клетчатой отделкой изнутри.",
+    "style": [
+      "повседневный",
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4631.JPG",
+        "hash": "f83c1ca800cc6b0c9682730814554d2ebb922066e6d30e2574f21668bd31d181"
+      },
+      {
+        "source": "IMG_4632.JPG",
+        "hash": "97f2cf95067d62c5d3425b3b82b7deef05b3dfdf1af4979d85c1eec2eae8c646"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "zegna-button-neck-jumper",
+    "name": "Светлый джемпер с воротником на пуговицах",
+    "category": "knitwear",
+    "brand": "Ermenegildo Zegna",
+    "size": "XL / 54",
+    "color": "Светло-серый",
+    "description": "Меланжевый джемпер с воротником-стойкой и планкой на три пуговицы.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4633.JPG",
+        "hash": "cea07d39482536c3f5ba861d5450057144657a56f9430f0c596cae5a1ab9ea74"
+      },
+      {
+        "source": "IMG_4635.JPG",
+        "hash": "aec4c6fe52353e281eee0d0459db61f92d3e374dd21211578f42a64b80e0a73a"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-green-turtleneck",
+    "name": "Зелёный свитер с высоким воротом",
+    "category": "knitwear",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Тёмно-зелёный",
+    "description": "Фактурный свитер с отложенным высоким воротом и небольшой нашивкой у нижнего края.",
+    "style": [
+      "повседневный",
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4636.JPG",
+        "hash": "b90498f00d6ca8dd6743dab95f0a6572c7008084b86c12225e77825eb22d7574"
+      },
+      {
+        "source": "IMG_4637.JPG",
+        "hash": "1ecd16d0d07522f905470c317c3b17fa6dec9bf2ec4dddeeaaf7a082c9c00d91"
+      },
+      {
+        "source": "IMG_4638.JPG",
+        "hash": "e42c0e070348cfac5406c1327919c2b48dd6a4509493638ddb52b89a073165be"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "fsbn-black-rib-knit",
+    "name": "Чёрный джемпер в рубчик",
+    "category": "knitwear",
+    "brand": "FSBN",
+    "size": "M",
+    "color": "Чёрный",
+    "description": "Фактурный джемпер Relaxed Fit с круглым вырезом и длинными рукавами.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4639.JPG",
+        "hash": "e0002e786bd1a1be3b61da62b9cac46283902d35361ea34a0b6c0587edd0a16d"
+      },
+      {
+        "source": "IMG_4640.JPG",
+        "hash": "5a4f4b935798e1986d575ebbeb7397e641222834d8eba9d0614458a2513329a5"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "ca-cream-sweatshirt",
+    "name": "Молочный свитшот",
+    "category": "knitwear",
+    "brand": "C&A",
+    "size": "L",
+    "color": "Молочный",
+    "description": "Однотонный свитшот с рукавами реглан и эластичными манжетами.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4641.JPG",
+        "hash": "0a4a57d9c474057cf2b52ab9f02d3cada7f3c023b9553c84e5341f188d2d62c5"
+      },
+      {
+        "source": "IMG_4642.JPG",
+        "hash": "19e4b0d38b3bdfb8b1773ead45d9b38c4987344a317287807a1d4345ed2b8a4b"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-beverly-hills-sweatshirt",
+    "name": "Свитшот Beverly Hills",
+    "category": "knitwear",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Графитовый",
+    "description": "Свитшот Loose Fit со светлым вертикальным принтом Beverly Hills на груди.",
+    "style": [
+      "городской",
+      "повседневный"
+    ],
+    "price": 34.99,
+    "currency": "EUR",
+    "storeUrl": "https://www2.hm.com/sk_sk/productpage.1261705005.html",
+    "photos": [
+      {
+        "source": "IMG_4643.JPG",
+        "hash": "e208e87303a1f405bb41b7ad3983301f849258c752191f4a9d248dcb77ebf5d8"
+      },
+      {
+        "source": "IMG_4645.JPG",
+        "hash": "2b0c64c853328a6951cd2660fcbdf23ff0a0da81f8c4e6e3ca5991b288cc4652"
+      },
+      {
+        "source": "IMG_4646.JPG",
+        "hash": "b944c5e9c51375ef445245ef11a64b688e469999fe404836c6daef2516c7c455"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "adidas-three-stripes-track-jacket",
+    "name": "Олимпийка с тремя полосками",
+    "category": "knitwear",
+    "brand": "adidas",
+    "size": "L",
+    "color": "Чёрный / белый",
+    "description": "Олимпийка на молнии с высоким воротником и белыми полосами по рукавам.",
+    "style": [
+      "спортивный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4647.JPG",
+        "hash": "cc86545f8d3ad0cb68b4de403a3342ec5f02c84f206bf38fa0bf459f8bfc0003"
+      },
+      {
+        "source": "IMG_4648.JPG",
+        "hash": "e43829a0e9a4dd611a66bf24b27f9094399e7e4a338e093423b88f71b70c86c3"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "adidas-three-stripes-track-pants",
+    "name": "Спортивные брюки с тремя полосками",
+    "category": "bottoms",
+    "brand": "adidas",
+    "size": "L",
+    "color": "Чёрный / белый",
+    "description": "Трикотажные брюки с эластичным поясом, логотипом и белыми полосами по бокам.",
+    "style": [
+      "спортивный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4649.JPG",
+        "hash": "b7a277560c65e2b1ad851bc9f8d9f71da3ce689c90d45a5e1b9acaa492b64d18"
+      },
+      {
+        "source": "IMG_4650.JPG",
+        "hash": "ead8f614c2e2e2c4f915722415095b32609102d32ff3921b42e642137a722cb3"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-light-grey-hoodie",
+    "name": "Светло-серый худи Relaxed",
+    "category": "knitwear",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Светло-серый",
+    "description": "Меланжевый худи с капюшоном на шнурке и объёмным передним карманом.",
+    "style": [
+      "повседневный",
+      "спортивный"
+    ],
+    "price": 19.99,
+    "currency": "EUR",
+    "storeUrl": "https://www2.hm.com/sk_sk/productpage.0970819007.html",
+    "photos": [
+      {
+        "source": "IMG_4651.JPG",
+        "hash": "0026572ddc6eb120486cf275888eb188142df3cbbbb5fea1b28f09a2715a90b1"
+      },
+      {
+        "source": "IMG_4652.JPG",
+        "hash": "7d4d50cc6eb1d81ff79e36c10f731557a48a64297dc4bde51ee447ab25134660"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-light-grey-joggers",
+    "name": "Светло-серые джоггеры Relaxed",
+    "category": "bottoms",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Светло-серый",
+    "description": "Меланжевые джоггеры с эластичными манжетами, поясом на шнурке и задним карманом.",
+    "style": [
+      "повседневный",
+      "спортивный"
+    ],
+    "price": 19.99,
+    "currency": "EUR",
+    "storeUrl": "https://www2.hm.com/sk_sk/productpage.1012056002.html",
+    "photos": [
+      {
+        "source": "IMG_4654.JPG",
+        "hash": "9fa5efff8e2439e61e34e97fbf64daaa261b8a73ae2e1c2bdb53955c5b039092"
+      },
+      {
+        "source": "IMG_4655.JPG",
+        "hash": "bd66a4c811860c66e40842e20750a016eeb0a27908a7346aa6ddea73e72ee15a"
+      },
+      {
+        "source": "IMG_4656.JPG",
+        "hash": "2b48c3ca7b30c3c3cc8bf4e06603eba37cac484b914684378ca7343343da8450"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "joly-bell-black-joggers",
+    "name": "Чёрные джоггеры с начёсом",
+    "category": "bottoms",
+    "brand": "Joly Bell",
+    "size": "L",
+    "color": "Чёрный",
+    "description": "Джоггеры с поясом на шнурке и карманом на молнии сзади. Хлопок 70%, полиэстер 30%.",
+    "style": [
+      "повседневный",
+      "спортивный"
+    ],
+    "price": 36.93,
+    "currency": "EUR",
+    "storeUrl": "https://www.jolybell.com/product/128",
+    "photos": [
+      {
+        "source": "IMG_4657.JPG",
+        "hash": "704337d3c75093647321d692b4ae65eea27aa571b4ea0980fa8498ac55f5d01f"
+      },
+      {
+        "source": "IMG_4658.JPG",
+        "hash": "48136a16957a23bae679a5a8b3ee260949be38d97c4630a3f27789dcae846b4f"
+      },
+      {
+        "source": "IMG_4659.JPG",
+        "hash": "2f7198d1e6d89c490a86c2ce7aa3862fe6b90646f6a339ca036837c1f4312864"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "joly-bell-black-sweatshirt",
+    "name": "Чёрный свитшот с начёсом",
+    "category": "knitwear",
+    "brand": "Joly Bell",
+    "size": "L",
+    "color": "Чёрный",
+    "description": "Однотонный свитшот с круглым вырезом и рукавами реглан. Хлопок 70%, полиэстер 30%.",
+    "style": [
+      "повседневный",
+      "спортивный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4660.JPG",
+        "hash": "4f1caa39aeffb4a4ce548df9b93966e5d7df044568173e6120ce89c76f911e06"
+      },
+      {
+        "source": "IMG_4661.JPG",
+        "hash": "6526798d9eaa2efb874473a627556f402bcf53697037647700e700123520c511"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "venom-graphic-tee",
+    "name": "Футболка Venom",
+    "category": "tops",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Чёрная футболка с крупным сине-оранжевым принтом Venom.",
+    "style": [
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4662.JPG",
+        "hash": "6615ff3915754f95381594594264577c60db6e6477bcae6f7c9e9c85f0f8235f"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "nike-red-futura-tee",
+    "name": "Красная футболка Nike",
+    "category": "tops",
+    "brand": "Nike",
+    "size": "L",
+    "color": "Красный",
+    "description": "Футболка The Nike Tee с чёрной надписью Nike и крупным белым логотипом Swoosh.",
+    "style": [
+      "спортивный",
+      "городской"
+    ],
+    "price": 24.95,
+    "currency": "EUR",
+    "storeUrl": "https://www.r-gol.com/en/t-shirt-nike-sportswear-tee-icon-futura-red%2Cp-133963",
+    "photos": [
+      {
+        "source": "IMG_4663.JPG",
+        "hash": "0948da90bab31d4ebedfa4f7095745c1d9f30eaecc60eb083919adf7ad45a576"
+      },
+      {
+        "source": "IMG_4664.JPG",
+        "hash": "e7241cd51d9d23e8a42d7279ba6c3d1620b57a8840c300a6fa9bc9f70a5eb911"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "fsbn-loyalty-red-tee",
+    "name": "Красная футболка Loyalty",
+    "category": "tops",
+    "brand": "FSBN",
+    "size": "L",
+    "color": "Красный",
+    "description": "Футболка Relaxed Fit с небольшой надписью Loyalty спереди и крупным граффити сзади.",
+    "style": [
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4665.JPG",
+        "hash": "4dae6793bf701454e6ad5ae9a7ed412929e650bee72b2ac863a0110d9051649b"
+      },
+      {
+        "source": "IMG_4666.JPG",
+        "hash": "bbaaec69bb677cd2746dcac45e4c0634a58f4be457ea41d7f24cdf21b6299e97"
+      },
+      {
+        "source": "IMG_4667.JPG",
+        "hash": "4178b286c19e462b820b1dcc44ea9a2f827651656faf0945b396b8af7f794cf0"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-black-regular-tee",
+    "name": "Чёрная футболка Regular Fit",
+    "category": "tops",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Чёрный",
+    "description": "Базовая футболка стандартного кроя с круглым вырезом.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4668.JPG",
+        "hash": "4631c02dea30e2c2084ce9a3133b8a3111a3574dc910017ffb38e32be054e70d"
+      },
+      {
+        "source": "IMG_4670.JPG",
+        "hash": "e69defbedfad3f041e24506ab71248765d2ab876a462975730bed37be3fdba27"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "hm-cream-regular-tee",
+    "name": "Молочная футболка Regular Fit",
+    "category": "tops",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Молочный",
+    "description": "Однотонная светлая футболка стандартного кроя с круглым вырезом.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4671.JPG",
+        "hash": "71dc416970633e4cc8cad0d8719369f69182eaa0fa8337a08f7ed49155e217e2"
+      },
+      {
+        "source": "IMG_4672.JPG",
+        "hash": "1ea549c768075fc46138b372612d36aeacc26844a9f50fe7284af3d085cf8a6b"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "drifter-grey-tee",
+    "name": "Светло-серая меланжевая футболка",
+    "category": "tops",
+    "brand": "Drifter",
+    "size": "L",
+    "color": "Светло-серый",
+    "description": "Базовая футболка из меланжевого трикотажа с круглым вырезом.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4673.JPG",
+        "hash": "c618350d07fec70cae1562e8352913dbbfd13063cca61f6cdffc32add975b26d"
+      },
+      {
+        "source": "IMG_4674.JPG",
+        "hash": "9d1da56ae106666bc699a95fc299b6f1f13307e590a564c1426598b0fb9d7b16"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "smog-grey-regular-tee",
+    "name": "Серая футболка SMOG",
+    "category": "tops",
+    "brand": "SMOG",
+    "size": "M",
+    "color": "Серый",
+    "description": "Однотонная серая футболка Regular Fit с круглым вырезом.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4675.JPG",
+        "hash": "3c3580c9149e6c9eddd9ad12f3c3247e76cc8b73079e843eeafe88e429efcbc8"
+      },
+      {
+        "source": "IMG_4676.JPG",
+        "hash": "9a1d8cde14e843bf0fe8af3b5f4d9832784b4d57283d683ba804f7feb0972929"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "ff-white-tee",
+    "name": "Белая футболка F&F",
+    "category": "tops",
+    "brand": "F&F",
+    "size": "M",
+    "color": "Белый",
+    "description": "Однотонная белая футболка с круглым вырезом.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4677.JPG",
+        "hash": "52620cfd75266cc236cfa6bed0fe0fb02e0a7b83d5c50aa9df4a3d1f535f5be2"
+      },
+      {
+        "source": "IMG_4678.JPG",
+        "hash": "62df2cb104e3e9d5ec33dabc6c3fd1a138349b86583af677d6c926bf31c41459"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "superdry-burgundy-down-jacket",
+    "name": "Бордовый пуховик Superdry",
+    "category": "outerwear",
+    "brand": "Superdry",
+    "size": "XL",
+    "color": "Бордовый",
+    "description": "Стёганый пуховик с воротником-стойкой, молнией и нашивкой на рукаве.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": 129.99,
+    "currency": "EUR",
+    "storeUrl": "https://www.superdry.de/herren/jacken/ultimate-core-daunenjacke-191839.html",
+    "photos": [
+      {
+        "source": "IMG_4681.JPG",
+        "hash": "4b4c28047050eab5eca368308821032e9811222f98f38af943b4e7a869ec91eb"
+      },
+      {
+        "source": "IMG_4682.JPG",
+        "hash": "3352d72f801dc649616dda7b9bb45dfb955c7c45a8b352e0f952d12aa932fe66"
+      },
+      {
+        "source": "IMG_4683.JPG",
+        "hash": "61a15b1e71dfcf04d16677bbbbc2c12223ec01b67acdfe4324bd07ffbdc89fe0"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "bershka-black-quilted-jacket",
+    "name": "Чёрная стёганая куртка",
+    "category": "outerwear",
+    "brand": "Bershka",
+    "size": "M",
+    "color": "Чёрный",
+    "description": "Куртка с глянцевой поверхностью, узкой горизонтальной стёжкой и капюшоном.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": 29.99,
+    "currency": "EUR",
+    "storeUrl": "https://www.zalando.sk/bershka-letna-bunda-black-bej22t0nb-q11.html",
+    "photos": [
+      {
+        "source": "IMG_4684.JPG",
+        "hash": "20415f8d4f9fa643e8c119417590c94417eeccef17d9163690206a9a75c2a146"
+      },
+      {
+        "source": "IMG_4685.JPG",
+        "hash": "cce74617956750e562560e434477d19ec6bc5af2b7a85dd43cc4e3965dce4aaf"
+      },
+      {
+        "source": "IMG_4687.JPG",
+        "hash": "9ddd52eddbf3faa6b641c21425dcc065c518c735a63ca74dd312fa633244a75e"
+      },
+      {
+        "source": "IMG_4688.JPG",
+        "hash": "2789716b805967cd174238bbc387c838c2450add0a7e853030675c042e261920"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "bershka-light-puffer",
+    "name": "Светлая объёмная стёганая куртка",
+    "category": "outerwear",
+    "brand": "Bershka",
+    "size": "M",
+    "color": "Светло-серый",
+    "description": "Объёмная куртка с капюшоном, широкой стёжкой и планкой на кнопках поверх молнии.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4689.JPG",
+        "hash": "d7448e53c42eeeea164f639284b9a25d61c1dbe6a38c0b36273b626f44289889"
+      },
+      {
+        "source": "IMG_4690.JPG",
+        "hash": "fd200e987a5862212a3c5b28370c13620fdf5983ee0b26fc7dced372043a94da"
+      },
+      {
+        "source": "IMG_4691.JPG",
+        "hash": "d11fb74ccfa5af6bc296bc56d77e6ef465e0cff37a8167841f41a794e35bdd66"
+      },
+      {
+        "source": "IMG_4692.JPG",
+        "hash": "ee07387312f9174e613d5f94b898beffe00f472148df55f02c7eb4596b9ece71"
+      },
+      {
+        "source": "IMG_4693.JPG",
+        "hash": "d38317908755c93dfa499c936bd0a2c1719ee7e8b791d16129809c4aaad24cff"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "silverskin-brown-jacket",
+    "name": "Коричневая куртка с меховым воротником",
+    "category": "outerwear",
+    "brand": "Silver Skin",
+    "size": "L",
+    "color": "Коричневый",
+    "description": "Куртка с фактурой под кожу, меховой подкладкой и карманами на молниях.",
+    "style": [
+      "городской",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4694.JPG",
+        "hash": "04a7550f5697c62dac3d93c6a560b80846b73651c3ffcb3de9e31ae67ab6ed08"
+      },
+      {
+        "source": "IMG_4695.JPG",
+        "hash": "0e81ca7851be7cc3c2fee754552a50df5ebde4c07375c30604e8751dc7c2e3b4"
+      },
+      {
+        "source": "IMG_4696.JPG",
+        "hash": "6ce02832b44be0dc5536034192430ade006cadcdd4e0b3a3854c95cc01c55586"
+      },
+      {
+        "source": "IMG_4697.JPG",
+        "hash": "5e4a1cc100b66b9a446d9371c0e44c750a068d53a648475e77040ed68298077f"
+      },
+      {
+        "source": "IMG_4698.JPG",
+        "hash": "12e17ef2a6ab0ed776fa7e18927632e9d605e69cd7c4d6c989b613c7545a35f4"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "black-epaulette-coat",
+    "name": "Чёрное пальто с погонами",
+    "category": "outerwear",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Однобортное пальто с широкими лацканами, погонами и карманами с клапанами.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4701.JPG",
+        "hash": "fb0190688a1011592073c29e9300fda5eba0d7ed7bd7b8a9a64d0e19b632f6d7"
+      },
+      {
+        "source": "IMG_4702.JPG",
+        "hash": "0f9f5f230797e61831cd7ea439d7ad8412dc81a2fbb7ac76fa854c04b975b192"
+      },
+      {
+        "source": "IMG_4703.JPG",
+        "hash": "8592c508f2f49d3929abe4428c3e94acdbb2297c2c19f9913f0d9ccd95b1b754"
+      },
+      {
+        "source": "IMG_4704.JPG",
+        "hash": "b16527e148f73b6b2c4ce314786ba0af048759c94fb6232caac6a72a6c4e34c1"
+      }
+    ],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
+    "id": "grey-blazer",
+    "name": "Серый пиджак",
+    "category": "outerwear",
+    "brand": "You and Me",
+    "size": "",
+    "color": "Серый",
+    "description": "Однобортный пиджак с лацканами и клапанами на карманах.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4585.JPG",
+        "hash": "9f008661c9d6c06660b2df89e906d2ae266dc88410d0fca4f9dc39a5bc66ad02"
+      },
+      {
+        "source": "IMG_4586.JPG",
+        "hash": "8de6c358037ef23a5f6daef34094b3b09b9741f606e0cae76a246b585b3ec7f4"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "zara-jeans",
+    "name": "Прямые джинсы Zara",
+    "category": "bottoms",
+    "brand": "Zara",
+    "size": "EU 40 / US 31",
+    "color": "Чёрный деним",
+    "description": "Чёрные джинсы из денима с прямыми штанинами.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4589.JPG",
+        "hash": "77c787cd9c846eb761318deca7811fe2278f9a0f5843bc47b8157fe625b38bd1"
+      },
+      {
+        "source": "IMG_4590.JPG",
+        "hash": "5862bb539311c639d401751a233a93cca8133ba18934c408590507dc4db4313f"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "bershka-striped-shirt",
+    "name": "Рубашка в широкую полоску",
+    "category": "shirts",
+    "brand": "Bershka",
+    "size": "M",
+    "color": "Чёрно-белый",
+    "description": "Свободная рубашка с короткими рукавами и контрастными вертикальными полосами.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": 28.53,
+    "currency": "EUR",
+    "storeUrl": "https://www.bershka.com/ge/en/relaxed-fit-short-sleeve-shirt-c0p196946154.html",
+    "photos": [
+      {
+        "source": "IMG_4567.JPG",
+        "hash": "bc1dc498dd562bd78ec69b3bac06e057ed2e46a7459b412b6ad43415d2316b60"
+      },
+      {
+        "source": "IMG_4568.JPG",
+        "hash": "e9c23a10c262828fe07de2d48a1b62ae54ff6422e8a34cfe08f83bf3e4313b39"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "bershka-noir-code",
+    "name": "Рубашка Noir Code",
+    "category": "shirts",
+    "brand": "Bershka",
+    "size": "",
+    "color": "Чёрный / белый",
+    "description": "Чёрная рубашка с контрастным воротником, монограммой спереди и вышивкой Noir Code на спине.",
+    "style": [
+      "городской"
+    ],
+    "price": 56.01,
+    "currency": "EUR",
+    "storeUrl": "https://www.bershka.com/us/embroidered-short-sleeve-boxy-fit-shirt-c0p194635117.html",
+    "photos": [
+      {
+        "source": "IMG_4571.JPG",
+        "hash": "cf03580fc7246e696aff6fc45696f009b4c9aac5691166b351a8271f97670bfe"
+      },
+      {
+        "source": "IMG_4572.JPG",
+        "hash": "6cc3122e18121018e9a85d9d01f8c7c9e3d8a607c0d9c673aeb3d7fe7412ac56"
+      },
+      {
+        "source": "IMG_4573.JPG",
+        "hash": "4cb66e2544260181b4c212c946c8aefe8c0e5e31b0ed9653c31e8051d613d461"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "smog-white-shirt",
+    "name": "Белая рубашка Smog",
+    "category": "shirts",
+    "brand": "Smog",
+    "size": "M",
+    "color": "Белый",
+    "description": "Светлая рубашка на пуговицах с длинными рукавами.",
+    "style": [
+      "повседневный",
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4579.JPG",
+        "hash": "c9c79586e8584cf6cb574334e63643d3ea8ca0e26398376fc1050fcb44022db1"
+      },
+      {
+        "source": "IMG_4580.JPG",
+        "hash": "d80595fc129a3495e2e0aee7d5e53613ac1c7e8ff9198ac2c9967c02ffc7a296"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "hm-green-tee",
+    "name": "Зелёная футболка H&M",
+    "category": "tops",
+    "brand": "H&M",
+    "size": "M",
+    "color": "Тёмно-зелёный",
+    "description": "Однотонная футболка свободного кроя с круглым вырезом.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4555.JPG",
+        "hash": "59f85ec2be325575b8e182e8d6a37346f2cc2f0a379a7730cf090498d5a12c66"
+      },
+      {
+        "source": "IMG_4557.JPG",
+        "hash": "67db3fcbbea87afe82764e919e1fe4760efef4e0195c2b6d17ff0136cdda2429"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "haggar-trousers",
+    "name": "Серые брюки Haggar",
+    "category": "bottoms",
+    "brand": "Haggar",
+    "size": "34 × 32",
+    "color": "Серый",
+    "description": "Прямые брюки со стрелками и карманами.",
+    "style": [
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4581.JPG",
+        "hash": "6a6b12dea962a66a4e0eaa90dae8e18dbe96fd51aee206d34d6ab6b75403c4b6"
+      },
+      {
+        "source": "IMG_4582.JPG",
+        "hash": "f7b39b4c4a82c534388df6855cdcc3f15ee5e83bb3e6828db5ab2e04df58e9c2"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "roy-robson-blazer",
+    "name": "Синий пиджак Roy Robson",
+    "category": "outerwear",
+    "brand": "Roy Robson",
+    "size": "",
+    "color": "Синий",
+    "description": "Однобортный пиджак с нагрудным карманом и контрастной подкладкой.",
+    "style": [
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4577.JPG",
+        "hash": "413d379d55f3289c1f18d6418866cd8a5f74b1823dd5a584a439dcdcd240a89f"
+      },
+      {
+        "source": "IMG_4578.JPG",
+        "hash": "273329633c8c6003732adcf78b4b013091e808cd57b5e3c3fe7f04314339272b"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "bershka-eminem",
+    "name": "Футболка Eminem",
+    "category": "tops",
+    "brand": "Bershka",
+    "size": "",
+    "color": "Белый",
+    "description": "Футболка свободного кроя с логотипом Eminem спереди и графикой The Eminem Show на спине.",
+    "style": [
+      "городской"
+    ],
+    "price": 33.57,
+    "currency": "EUR",
+    "storeUrl": "https://www.bershka.com/us/eminem-relaxed-fit-print-t-shirt-c0p226927034.html",
+    "photos": [
+      {
+        "source": "IMG_4558.JPG",
+        "hash": "e27fabec8ad8986afc8ceafbe7a35ff9faf3de9f05a37c36b3e1c0b5dcf8c40d"
+      },
+      {
+        "source": "IMG_4559.JPG",
+        "hash": "a7aa0f5fc7a33eb9ded25e8bc769e13cb69be97d2cbecd2674aa436ccf706402"
+      },
+      {
+        "source": "IMG_4560.JPG",
+        "hash": "db55d51e84ce6e8ca54a00a8df6f35ddfcea888bdcb2d09b7385ad16a3bf914a"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "house-metallica",
+    "name": "Чёрная майка Metallica Kill ’Em All",
+    "category": "tops",
+    "brand": "House",
+    "size": "",
+    "color": "Чёрный / красный",
+    "description": "Чёрная майка без рукавов с графикой альбома Kill ’Em All спереди и надписью Metallica на спине.",
+    "style": [
+      "городской"
+    ],
+    "price": 19.99,
+    "currency": "EUR",
+    "storeUrl": "https://www.housebrand.com/sk/sk/tielko-903iy-99x",
+    "photos": [
+      {
+        "source": "IMG_4561.JPG",
+        "hash": "0defdab716cfbd77bf656fbc70dc3eef74b6623310612ab56e0b8435f5235057"
+      },
+      {
+        "source": "IMG_4562.JPG",
+        "hash": "bfac97a2597ecc8cb94fbc6cc812f5ba066f32960ad2390262ca0aef9b0cf17c"
+      },
+      {
+        "source": "IMG_4563.JPG",
+        "hash": "5a146a591b57b882bf77b5006a7fdd4f67e5211637639f882f5d61b76e24f8c1"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "cropp-beastie-boys",
+    "name": "Футболка Beastie Boys",
+    "category": "tops",
+    "brand": "Cropp",
+    "size": "M",
+    "color": "Белый",
+    "description": "Футболка с графикой Beastie Boys по мотивам альбома Ill Communication.",
+    "style": [
+      "городской"
+    ],
+    "price": 20.8,
+    "currency": "EUR",
+    "storeUrl": "https://www.cropp.com/ua/uk/bila-futbolka-z-pryntom-beastie-boys-2-556fn-00x",
+    "photos": [
+      {
+        "source": "IMG_4550.JPG",
+        "hash": "c4156617d3253b4e566ca92747b92d4b8f9294874f37bb7027651b47b5852043"
+      },
+      {
+        "source": "IMG_4551.JPG",
+        "hash": "9eca84a9ce34fe5e1ee182ad90ed22f8673487eacc1e39705699065b196eceb3"
+      },
+      {
+        "source": "IMG_4552.JPG",
+        "hash": "d3236991006b7c65c1fd8adb25f0cf77f42dcb65864d033daac24196810646d0"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "bershka-butterfly",
+    "name": "Футболка с бабочкой",
+    "category": "tops",
+    "brand": "Bershka",
+    "size": "M",
+    "color": "Белый",
+    "description": "Светлая футболка с крупным зелёно-оранжевым принтом.",
+    "style": [
+      "городской"
+    ],
+    "price": 24.22,
+    "currency": "EUR",
+    "storeUrl": "https://www.bershka.com/us/short-sleeve-t-shirt-with-print-c0p197309107.html",
+    "photos": [
+      {
+        "source": "IMG_4553.JPG",
+        "hash": "d797a81616d2b43efc74aa587d82bfbaa253d6d3d0aa61afd9ab8875aab8eaac"
+      },
+      {
+        "source": "IMG_4554.JPG",
+        "hash": "a81a0db1604559e91b755c57bf2126f1a89c08b44c22e30c7424fd43e53d8c44"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "hm-black-zip",
+    "name": "Чёрная толстовка на молнии",
+    "category": "knitwear",
+    "brand": "H&M",
+    "size": "L",
+    "color": "Чёрный",
+    "description": "Свободная толстовка с капюшоном, молнией и накладными карманами.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4544.JPG",
+        "hash": "5048a3b0e167541d9c9a2e7695fcb8d1476a93b3dfba96ee1de19b123e3ac306"
+      },
+      {
+        "source": "IMG_4545.JPG",
+        "hash": "d96b82a3cc185d4e516a3093ed4d18bbb131f213bc86a6f499441406c8c832de"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "fsbn-red-zip",
+    "name": "Красная толстовка на молнии",
+    "category": "knitwear",
+    "brand": "FSBN",
+    "size": "XL",
+    "color": "Красный",
+    "description": "Красная толстовка с капюшоном и молнией по всей длине.",
+    "style": [
+      "спортивный",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4546.JPG",
+        "hash": "a06d81fcd3ee1aadd4bd746c2da606b0b41cf149e7cb4a6f251692637f3c8c15"
+      },
+      {
+        "source": "IMG_4547.JPG",
+        "hash": "dff33ea97a107bd8bf35f487fb1a40803e92e9394f34ac1dd561712b1194ca9f"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "black-tee",
+    "name": "Базовая чёрная футболка",
+    "category": "tops",
+    "brand": "",
+    "size": "M",
+    "color": "Чёрный",
+    "description": "Однотонная тёмная футболка с круглым вырезом.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4548.JPG",
+        "hash": "b9195e1bed57e94f62ae1791dc931e9eb552295d5b809e9306be9114c5d30194"
+      },
+      {
+        "source": "IMG_4549.JPG",
+        "hash": "53ea74d8d7c633be83bc7d87a46f3eb75f807f3f2bc1da13fe6cd09e6eb3ab9c"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "urban-rags-flames",
+    "name": "Рубашка с принтом пламени",
+    "category": "shirts",
+    "brand": "Urban Rags",
+    "size": "L",
+    "color": "Чёрный / оранжевый",
+    "description": "Рубашка с короткими рукавами и огненным принтом по низу.",
+    "style": [
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4564.JPG",
+        "hash": "c585f709383d62bebc396cc3ce0ffc844ab0555f23f73b2efb93805ce10f3646"
+      },
+      {
+        "source": "IMG_4565.JPG",
+        "hash": "c2c7ccdeb49b81e75a17989e97b50834d624e5b8775e9694998ec5f3d359cbb5"
+      },
+      {
+        "source": "IMG_4566.JPG",
+        "hash": "866b7e14ccba1693cfef774bd8a3ab83523f3e32c769d9acf1bc3fc319f6081b"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "smog-short-sleeve",
+    "name": "Светлая рубашка с коротким рукавом",
+    "category": "shirts",
+    "brand": "Smog",
+    "size": "L",
+    "color": "Светло-серый",
+    "description": "Светлая рубашка на пуговицах с короткими рукавами.",
+    "style": [
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4569.JPG",
+        "hash": "82f2dc99f7026b04f55dadae21c8631e4781704bfac6fe498be3258420dd5c27"
+      },
+      {
+        "source": "IMG_4570.JPG",
+        "hash": "193b11b79cb0fe116b687a1d78b59102c9cc3279756a23572df4234c8f77ebbe"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "smog-dark-shirt",
+    "name": "Тёмная рубашка Smog",
+    "category": "shirts",
+    "brand": "Smog",
+    "size": "L",
+    "color": "Тёмно-синий",
+    "description": "Однотонная рубашка с длинными рукавами и классическим воротником.",
+    "style": [
+      "повседневный",
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4574.JPG",
+        "hash": "e2b61fd60d9ad7c1e9a8d37e2ee90ec7156c517cabd98230e6963e060f6da50d"
+      },
+      {
+        "source": "IMG_4575.JPG",
+        "hash": "87268efb570655fc1a0641e88963c44e7dfaccdee0bb0e0f9c4dbf96e52b7477"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "black-waistcoat",
+    "name": "Чёрный костюмный жилет",
+    "category": "knitwear",
+    "brand": "",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Жилет на пуговицах с V-образным вырезом.",
+    "style": [
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4576.JPG",
+        "hash": "ed8a95aac8fb7ccb8a9378deb26810fcd38b50d70ff638e3e2eb02df5d55b972"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "emidio-tucci-tie",
+    "name": "Светлый галстук Emidio Tucci",
+    "category": "accessories",
+    "brand": "Emidio Tucci",
+    "size": "",
+    "color": "Серо-голубой",
+    "description": "Фактурный серо-голубой галстук с готовым узлом.",
+    "style": [
+      "классический"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4583.JPG",
+        "hash": "1f65551ba1e4d680dc15c2569d727f4e82b3257557cab7164e19bef643c6551e"
+      },
+      {
+        "source": "IMG_4584.JPG",
+        "hash": "db6edce36990ea7181f7dc6e78c67ff05d87480158fcd63c705be575cd4331a3"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "telodvizheniya-hoodie",
+    "name": "Светлая толстовка с капюшоном",
+    "category": "knitwear",
+    "brand": "Телодвижения",
+    "size": "48",
+    "color": "Молочный",
+    "description": "Светлое худи с накладным карманом и графикой на груди.",
+    "style": [
+      "повседневный",
+      "городской",
+      "спортивный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4587.JPG",
+        "hash": "3b9ba8d808e0b22984e399df1fbcb1e9ae6284774c1170bc7aae68cf566a1354"
+      },
+      {
+        "source": "IMG_4588.JPG",
+        "hash": "b208b61cf4e0cbef3d0737df356cbbf860616d3d1a6dca16229e962223c5d080"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "skechers-cap",
+    "name": "Чёрная кепка Skechers",
+    "category": "accessories",
+    "brand": "Skechers",
+    "size": "One size",
+    "color": "Чёрный",
+    "description": "Кепка с изогнутым козырьком и вышитым логотипом.",
+    "style": [
+      "спортивный",
+      "повседневный"
+    ],
+    "price": 19.95,
+    "currency": "EUR",
+    "storeUrl": "https://www.atmosferasport.es/skechers/sombrero-skechers-tearstop-snapback-hat-bold-negro-hombre-110425.html",
+    "photos": [
+      {
+        "source": "IMG_4591.JPG",
+        "hash": "5c01035523a64041bcf0806b1ccc72f1fbd40ef34267c3627add31a7b520d07b"
+      },
+      {
+        "source": "IMG_4592.JPG",
+        "hash": "68f5eadeac48d367446e0106d42781a3941e7a6c931288cf5f533073fa9c0a9f"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "new-era-astros",
+    "name": "Кепка Astros World Series 2019",
+    "category": "accessories",
+    "brand": "New Era",
+    "size": "OSFM",
+    "color": "Чёрный / золотистый",
+    "description": "Кепка 39THIRTY с вышивкой Houston Astros World Series Champions.",
+    "style": [
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4593.JPG",
+        "hash": "aa2aa846fe97cc8134ef78af386e0da8b2a12e789584fe9f62e84216202289ad"
+      },
+      {
+        "source": "IMG_4594.JPG",
+        "hash": "3cd47ec3b640b972d97e2e8612345548afa93238b7204f4665b0bef17d8eb387"
+      },
+      {
+        "source": "IMG_4595.JPG",
+        "hash": "b38f715d65aa6d8633a73a32058d21f8f8b1e8a2e0cb0f2e8c423a5c3215013f"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "pull-bear-bag",
+    "name": "Чёрная сумка через плечо",
+    "category": "accessories",
+    "brand": "Pull&Bear",
+    "size": "",
+    "color": "Чёрный",
+    "description": "Компактная чёрная сумка на молнии с широким ремнём.",
+    "style": [
+      "повседневный",
+      "городской"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [
+      {
+        "source": "IMG_4596.JPG",
+        "hash": "3bd7396268c76a2f8708c46517f61ab01b3d575ef27d157e67d2ffd7b079eaf0"
+      },
+      {
+        "source": "IMG_4597.JPG",
+        "hash": "23ad7e125615f4e6009fc2e9850bf82482b7fc0f41f501d85ec46e5d1da26600"
+      },
+      {
+        "source": "IMG_4598.JPG",
+        "hash": "ce0184511eca2db33ab74385c4ee08c9d96ec62cc62603badaa9a4d39f5e3ea6"
+      }
+    ],
+    "createdAt": "2026-12-26T14:00:00.000Z"
+  }
+]

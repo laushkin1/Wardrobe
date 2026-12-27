@@ -1,0 +1,13 @@
+{
+  "name": "wardrobe-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "phone": "node server.mjs --phone"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
