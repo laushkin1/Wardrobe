@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "phone": "node server.mjs --phone"
+    "phone": "node server.mjs --phone",
+    "export:pages": "node scripts/build-pages.mjs --export",
+    "build:pages": "node scripts/build-pages.mjs"
   },
   "engines": {
     "node": ">=18"

@@ -3,6 +3,7 @@ import { studioFronts, studioBacks } from './studio-photos.js';
 import { countLabel, formats, resolveLanguage, translate } from './i18n.js';
 import { catalogText } from './catalog-text.js';
 import { lookTranslation, lookTranslationFields, needsLookTranslation, translateLookTexts } from './look-translations.js';
+import { createBrowserWardrobe } from './browser-wardrobe.js';
 
 const categories = {
   tops: 'Футболки и поло', shirts: 'Рубашки', knitwear: 'Трикотаж',
@@ -39,6 +40,10 @@ const dialog = document.querySelector('#dialog');
 const toast = document.querySelector('#toast');
 const draftTray = document.querySelector('#draft-tray');
 const languageSelect = document.querySelector('#language-select');
+const appUrl = new URL('./', import.meta.url);
+const browserWardrobe = document.documentElement.dataset.wardrobeStorage === 'browser'
+  ? createBrowserWardrobe(new URL('wardrobe-data.json', appUrl)) : null;
+const storageKey = (name) => browserWardrobe ? `wardrobe:${appUrl.pathname}:${name}` : name;
 let language = readLanguage();
 let loaded = false;
 let toastTimer;
@@ -62,7 +67,7 @@ const itemName = (item) => catalogCopy(item.name);
 const lookText = (look, field) => lookTranslation(look, field, language);
 
 function readLanguage() {
-  try { return resolveLanguage(localStorage.getItem('wardrobe-language')); }
+  try { return resolveLanguage(localStorage.getItem(storageKey('wardrobe-language'))); }
   catch { return 'ru'; }
 }
 
@@ -83,7 +88,7 @@ function translateShell() {
 
 function readDraft() {
   try {
-    const saved = JSON.parse(localStorage.getItem('svoe-draft'));
+    const saved = JSON.parse(localStorage.getItem(storageKey('svoe-draft')));
     if (saved && Array.isArray(saved.itemIds)) {
       return {
         ...(typeof saved.id === 'string' ? { id: saved.id } : {}),
@@ -97,7 +102,7 @@ function readDraft() {
 }
 
 function persistDraft() {
-  try { localStorage.setItem('svoe-draft', JSON.stringify(draft)); } catch {}
+  try { localStorage.setItem(storageKey('svoe-draft'), JSON.stringify(draft)); } catch {}
   const count = document.querySelector('#draft-count');
   count.hidden = !draft.itemIds.length;
   count.textContent = draft.itemIds.length;
@@ -139,7 +144,8 @@ function productImage(item, { photo = galleryPhotos(item)[0], eager = false } = 
   if (!photo) return `<span class="frame-placeholder" role="img" aria-label="${t('Студийное изображение пока недоступно')}">${icon('hanger', 36)}</span>`;
   const name = itemName(item);
   const alt = photo.title ? `${name} · ${photo.title}` : name;
-  return `<img class="studio-photo" src="${sanitize(photo.src)}" alt="${sanitize(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  const src = new URL(photo.src.replace(/^\//, ''), appUrl).pathname;
+  return `<img class="studio-photo" src="${sanitize(src)}" alt="${sanitize(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 }
 
 function renderDraftTray(revealLast = false) {
@@ -171,6 +177,7 @@ function showToast(message) {
 }
 
 async function request(path, method = 'GET', body) {
+  if (browserWardrobe) return browserWardrobe(path, method, body, language);
   const response = await fetch(path, {
     method,
     headers: {
@@ -194,6 +201,7 @@ function applyState(state) {
 
 function route() {
   const [page, id = ''] = (location.hash.slice(1) || 'catalog').split('/');
+  if (browserWardrobe && page === 'import') return { page: 'catalog', id: '' };
   try { return { page: page === 'inspiration' ? 'looks' : page, id: decodeURIComponent(id) }; }
   catch { return { page: 'catalog', id: '' }; }
 }
@@ -908,7 +916,7 @@ document.addEventListener('submit', (event) => {
 
 languageSelect.addEventListener('change', () => {
   language = resolveLanguage(languageSelect.value);
-  try { localStorage.setItem('wardrobe-language', language); } catch {}
+  try { localStorage.setItem(storageKey('wardrobe-language'), language); } catch {}
   translateShell();
   toast.classList.remove('visible');
   if (!loaded) return initialize();
@@ -941,7 +949,8 @@ async function initialize() {
 }
 
 document.querySelector('#header-import').innerHTML = icon('import', 19);
+document.querySelector('#header-import').hidden = Boolean(browserWardrobe);
 document.querySelector('#header-plus').innerHTML = icon('plus', 16);
-document.querySelector('#phone-access').hidden = !['127.0.0.1', 'localhost'].includes(location.hostname);
+document.querySelector('#phone-access').hidden = Boolean(browserWardrobe) || !['127.0.0.1', 'localhost'].includes(location.hostname);
 translateShell();
 initialize();

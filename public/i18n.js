@@ -1,5 +1,6 @@
 // Russian messages are also the fallback for untranslated text.
 const messages = new Map([
+  ["Не удалось сохранить изменения в браузере.",["Could not save your changes in this browser.","Не вдалося зберегти зміни в браузері."]],
   ["С телефона",["On your phone","З телефона"]],
   ["Гардероб на телефоне",["Wardrobe on your phone","Гардероб на телефоні"]],
   ["Подключите компьютер и телефон к одной частной сети Wi-Fi. Ссылка появится, когда компьютер получит локальный адрес.",["Connect your computer and phone to the same private Wi-Fi network. The link will appear when the computer gets a local address.","Під’єднайте комп’ютер і телефон до однієї приватної мережі Wi-Fi. Посилання з’явиться, коли комп’ютер отримає локальну адресу."]],
