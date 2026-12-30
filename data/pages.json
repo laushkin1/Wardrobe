@@ -644,6 +644,23 @@
       "createdAt": "2026-12-26T18:38:53.818Z"
     },
     {
+      "id": "ca-premium-slim-trousers",
+      "name": "Серые брюки Premium Slim",
+      "category": "bottoms",
+      "brand": "C&A",
+      "size": "W33 L32",
+      "color": "Серый",
+      "description": "Серые зауженные брюки из линейки Premium со шлёвками для ремня.",
+      "style": [
+        "классический",
+        "повседневный"
+      ],
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-26T18:38:53.818Z"
+    },
+    {
       "id": "hm-light-cargo",
       "name": "Светло-зелёные брюки-карго",
       "category": "bottoms",
@@ -1264,22 +1281,6 @@
       "createdAt": "2026-12-26T14:00:00.000Z"
     },
     {
-      "id": "haggar-trousers",
-      "name": "Серые брюки Haggar",
-      "category": "bottoms",
-      "brand": "Haggar",
-      "size": "34 × 32",
-      "color": "Серый",
-      "description": "Прямые брюки со стрелками и карманами.",
-      "style": [
-        "классический"
-      ],
-      "price": null,
-      "currency": "",
-      "storeUrl": "",
-      "createdAt": "2026-12-26T14:00:00.000Z"
-    },
-    {
       "id": "roy-robson-blazer",
       "name": "Синий пиджак Roy Robson",
       "category": "outerwear",
@@ -1599,11 +1600,11 @@
     {
       "id": "08afbe19-ca68-47e7-96d1-2acce45a28ec",
       "name": "Новый год · серый костюм и зелёный свитер",
-      "notes": "Серый пиджак и брюки Haggar в тон, тёмно-зелёный свитер с высоким воротом и чёрные челси. Кольцо «Летучая мышь» добавляет серебристый акцент. Чёрное пальто можно накинуть поверх пиджака по дороге.",
+      "notes": "Серый пиджак и серые брюки C&A, тёмно-зелёный свитер с высоким воротом и чёрные челси. Кольцо «Летучая мышь» добавляет серебристый акцент. Чёрное пальто можно накинуть поверх пиджака по дороге.",
       "itemIds": [
         "grey-blazer",
         "hm-green-turtleneck",
-        "haggar-trousers",
+        "ca-premium-slim-trousers",
         "hm-black-chelsea-boots",
         "open-bat-ring",
         "black-epaulette-coat"

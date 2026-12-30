@@ -680,6 +680,24 @@
     "createdAt": "2026-12-26T18:37:19.576Z"
   },
   {
+    "id": "ca-premium-slim-trousers",
+    "name": "Серые брюки Premium Slim",
+    "category": "bottoms",
+    "brand": "C&A",
+    "size": "W33 L32",
+    "color": "Серый",
+    "description": "Серые зауженные брюки из линейки Premium со шлёвками для ремня.",
+    "style": [
+      "классический",
+      "повседневный"
+    ],
+    "price": null,
+    "currency": "",
+    "storeUrl": "",
+    "photos": [],
+    "createdAt": "2026-12-26T18:37:19.576Z"
+  },
+  {
     "id": "hm-light-cargo",
     "name": "Светло-зелёные брюки-карго",
     "category": "bottoms",
@@ -1329,23 +1347,6 @@
     "style": [
       "повседневный",
       "городской"
-    ],
-    "price": null,
-    "currency": "",
-    "storeUrl": "",
-    "photos": [],
-    "createdAt": "2026-12-26T14:00:00.000Z"
-  },
-  {
-    "id": "haggar-trousers",
-    "name": "Серые брюки Haggar",
-    "category": "bottoms",
-    "brand": "Haggar",
-    "size": "34 × 32",
-    "color": "Серый",
-    "description": "Прямые брюки со стрелками и карманами.",
-    "style": [
-      "классический"
     ],
     "price": null,
     "currency": "",

@@ -4,6 +4,7 @@ import { countLabel, formats, resolveLanguage, translate } from './i18n.js';
 import { catalogText } from './catalog-text.js';
 import { lookTranslation, lookTranslationFields, needsLookTranslation, translateLookTexts } from './look-translations.js';
 import { createBrowserWardrobe } from './browser-wardrobe.js';
+import { enableOutfitReordering } from './outfit-reorder.js';
 
 const categories = {
   tops: 'Футболки и поло', shirts: 'Рубашки', knitwear: 'Трикотаж',
@@ -83,6 +84,7 @@ const icons = {
   edit: '<path d="m13 7 4 4M4 20l5-.9L20 8l-4-4L5 15z"/>',
   copy: '<rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 5V4H4v12h1"/>',
   trash: '<path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/>',
+  grip: '<circle cx="9" cy="5" r="1" fill="currentColor"/><circle cx="15" cy="5" r="1" fill="currentColor"/><circle cx="9" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="9" cy="19" r="1" fill="currentColor"/><circle cx="15" cy="19" r="1" fill="currentColor"/>',
 };
 
 const main = document.querySelector('#main');
@@ -198,6 +200,29 @@ function productImage(item, { photo = galleryPhotos(item)[0], eager = false } = 
   return `<img class="studio-photo" src="${sanitize(src)}" alt="${sanitize(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 }
 
+function reorderHandle(item) {
+  const label = sanitize(t('Переместить {name}', { name: itemName(item) }));
+  return `<button class="reorder-handle" type="button" aria-label="${label}" title="${label}"
+    aria-pressed="false" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight">${icon('grip', 16)}</button>`;
+}
+
+function moveDraftItem(id, targetId) {
+  const from = draft.itemIds.indexOf(id);
+  const to = draft.itemIds.indexOf(targetId);
+  if (from < 0 || to < 0 || from === to) return;
+  draft.itemIds.splice(from, 1);
+  draft.itemIds.splice(to, 0, id);
+  persistDraft();
+  for (const list of document.querySelectorAll('[data-reorder-list]')) {
+    const entries = Array.from(list.children);
+    if (from < to) entries[to].after(entries[from]);
+    else entries[to].before(entries[from]);
+  }
+  showToast(t('{name} теперь на позиции {position} из {total}', {
+    name: itemName(byId(id)), position: to + 1, total: draft.itemIds.length,
+  }));
+}
+
 function renderDraftTray(revealLast = false) {
   const selected = lookItems(draft.itemIds);
   const scrollTop = draftTray.querySelector('.draft-thumbnails')?.scrollTop ?? 0;
@@ -206,10 +231,11 @@ function renderDraftTray(revealLast = false) {
     draftTray.replaceChildren();
     return;
   }
-  draftTray.innerHTML = `<div class="draft-thumbnails">${selected.map((item) => {
+  draftTray.innerHTML = `<div class="draft-thumbnails" data-reorder-list>${selected.map((item) => {
     const name = itemName(item);
     const removeLabel = sanitize(t('Убрать {name}', { name }));
-    return `<div class="draft-entry">
+    return `<div class="draft-entry" data-reorder-item="${sanitize(item.id)}">
+      ${selected.length > 1 ? reorderHandle(item) : ''}
       <a class="draft-thumbnail" href="${itemHref(item.id)}" aria-label="${sanitize(name)}" title="${sanitize(name)}">${productImage(item)}</a>
       <button class="draft-remove" type="button" data-action="remove" data-id="${sanitize(item.id)}" aria-label="${removeLabel}" title="${removeLabel}">${icon('close', 13)}</button>
     </div>`;
@@ -606,9 +632,11 @@ function builder() {
     <div class="builder-layout">
       <section class="builder-main" aria-labelledby="selected-title">
         <div class="section-head"><h2 class="section-title" id="selected-title">${t('В образе')}</h2><span class="count">${itemCount(selected.length)}</span></div>
-        ${selected.length ? `<div class="selected-grid">${selected.map((item) => `<article class="selected-item">
+        ${selected.length > 1 ? `<p class="reorder-help">${t('Удерживайте ручку и перетаскивайте вещи, чтобы изменить порядок.')}</p>` : ''}
+        ${selected.length ? `<div class="selected-grid" data-reorder-list>${selected.map((item) => `<article class="selected-item" data-reorder-item="${sanitize(item.id)}">
           <a href="${itemHref(item.id)}"><div class="product-photo">${productImage(item)}</div>
           <h3>${sanitize(itemName(item))}</h3><span>${sanitize(t(labels[item.category] || ''))}</span></a>
+          ${selected.length > 1 ? reorderHandle(item) : ''}
           <button class="remove-piece icon-button" data-action="remove" data-id="${sanitize(item.id)}" type="button" aria-label="${sanitize(t('Убрать {name}', { name: itemName(item) }))}">${icon('close', 15)}</button>
         </article>`).join('')}</div>` : empty(t('Начните с одной вещи'), t('Выберите её в каталоге или из подборки ниже.'), `<a href="#catalog" class="button">${t('Открыть каталог')}</a>`)}
       </section>
@@ -949,6 +977,8 @@ async function submitForm(form) {
     button.disabled = false;
   }
 }
+
+enableOutfitReordering(moveDraftItem);
 
 document.addEventListener('click', (event) => {
   const logo = event.target.closest('a[data-catalog-home]');

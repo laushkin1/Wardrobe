@@ -5,7 +5,6 @@ export const studioFronts = {
   "bershka-noir-code": "/studio/bershka-noir-code-front.jpg",
   "smog-white-shirt": "/studio/smog-white-shirt-front.jpg",
   "hm-green-tee": "/studio/hm-green-tee-front.jpg",
-  "haggar-trousers": "/studio/haggar-trousers-front.jpg",
   "roy-robson-blazer": "/studio/roy-robson-blazer-front.jpg",
   "bershka-eminem": "/studio/bershka-eminem-front.jpg",
   "house-metallica": "/studio/house-metallica-front.jpg",
@@ -91,7 +90,8 @@ export const studioFronts = {
   "uniqlo-heattech-ultra-warm-turtleneck": "/studio/uniqlo-heattech-ultra-warm-turtleneck-front.jpg",
   "house-light-denim-cargo-shorts": "/studio/house-light-denim-cargo-shorts-front.jpg",
   "fsbn-charcoal-drawstring-shorts": "/studio/fsbn-charcoal-drawstring-shorts-front.jpg",
-  "jack-jones-blue-denim-shorts": "/studio/jack-jones-blue-denim-shorts-front.jpg"
+  "jack-jones-blue-denim-shorts": "/studio/jack-jones-blue-denim-shorts-front.jpg",
+  "ca-premium-slim-trousers": "/studio/ca-premium-slim-trousers-front.jpg"
 };
 
 export const studioBacks = {
@@ -122,11 +122,6 @@ export const studioBacks = {
   },
   "hm-green-tee": {
     "src": "/studio/hm-green-tee-back.jpg",
-    "title": "Вид сзади",
-    "note": "Приблизительная визуализация"
-  },
-  "haggar-trousers": {
-    "src": "/studio/haggar-trousers-back.jpg",
     "title": "Вид сзади",
     "note": "Приблизительная визуализация"
   },
@@ -539,5 +534,10 @@ export const studioBacks = {
     "src": "/studio/jack-jones-blue-denim-shorts-back.jpg",
     "title": "Вид сзади",
     "note": "Студийная визуализация"
+  },
+  "ca-premium-slim-trousers": {
+    "src": "/studio/ca-premium-slim-trousers-back.jpg",
+    "title": "Вид сзади",
+    "note": "Приблизительная визуализация"
   }
 };

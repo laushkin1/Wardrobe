@@ -49,7 +49,7 @@ async function buildPages() {
   await fs.rm(output, { recursive: true, force: true });
   await fs.mkdir(path.join(output, 'studio'), { recursive: true });
   const files = ['app.js', 'browser-wardrobe.js', 'catalog-text.js', 'i18n.js', 'look-translations.js',
-    'recommendations.js', 'studio-photos.js', 'styles.css', 'wardrobe-mark.png'];
+    'outfit-reorder.js', 'recommendations.js', 'studio-photos.js', 'styles.css', 'wardrobe-mark.png'];
   await Promise.all([...files, ...images].map((name) => fs.copyFile(fromRoot('public', name), path.join(output, name))));
   await fs.copyFile(snapshot, path.join(output, 'wardrobe-data.json'));
 
