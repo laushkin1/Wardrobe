@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "house-light-denim-cargo-shorts",
+      "name": "Светло-голубые джинсовые шорты-карго House",
+      "description": "Шорты свободного кроя из светло-голубого денима. По два накладных кармана с клапанами на каждой штанине и два открытых кармана сзади.",
+      "brand": "House",
+      "size": "32",
+      "color": "Светло-голубой",
+      "style": [
+        "городской",
+        "повседневный"
+      ],
+      "category": "bottoms",
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-30T14:44:43.714Z"
+    },
+    {
+      "id": "fsbn-charcoal-drawstring-shorts",
+      "name": "Графитовые шорты FSBN на шнурке",
+      "description": "Мягкие трикотажные шорты с эластичным поясом и шнурком. Два боковых кармана и один накладной карман сзади.",
+      "brand": "FSBN",
+      "size": "L",
+      "color": "Графитовый",
+      "style": [
+        "повседневный",
+        "спортивный"
+      ],
+      "category": "bottoms",
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-30T14:44:43.714Z"
+    },
+    {
+      "id": "jack-jones-blue-denim-shorts",
+      "name": "Синие джинсовые шорты Jack & Jones",
+      "description": "Шорты прямого кроя из синего денима с высветлениями. Пять карманов, контрастная строчка и фирменная нашивка сзади на поясе.",
+      "brand": "Jack & Jones",
+      "size": "M",
+      "color": "Синий",
+      "style": [
+        "повседневный",
+        "городской"
+      ],
+      "category": "bottoms",
+      "price": null,
+      "currency": "",
+      "storeUrl": "",
+      "createdAt": "2026-12-30T14:44:43.714Z"
+    },
+    {
       "id": "jolybag-plus-black",
       "name": "Чёрный рюкзак JOLY.BAG PLUS BLACK",
       "description": "Городской рюкзак из Cordura объёмом 20 л. Мягкая спинка, боковые карманы на молнии и отделение для ноутбука до 17 дюймов. На боковой молнии закреплён серебристый брелок.",
@@ -583,23 +634,6 @@
       "size": "32",
       "color": "Чёрный",
       "description": "Однотонные зауженные брюки со шлёвками для ремня.",
-      "style": [
-        "классический",
-        "повседневный"
-      ],
-      "price": null,
-      "currency": "",
-      "storeUrl": "",
-      "createdAt": "2026-12-26T18:38:53.818Z"
-    },
-    {
-      "id": "ca-premium-slim-trousers",
-      "name": "Серые брюки Premium Slim",
-      "category": "bottoms",
-      "brand": "C&A",
-      "size": "W33 L32",
-      "color": "Серый",
-      "description": "Серые зауженные брюки из линейки Premium со шлёвками для ремня.",
       "style": [
         "классический",
         "повседневный"

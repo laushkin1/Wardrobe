@@ -22,7 +22,10 @@ function savedLooks(base, changes) {
 
 async function wardrobeState(base, changes) {
   const items = base.items.map((item) => ({ ...item, ...changes.items[item.id] }));
-  const saved = savedLooks(base, changes);
+  const catalogIds = new Set(items.map(({ id }) => id));
+  const saved = savedLooks(base, changes).map((look) => ({
+    ...look, itemIds: look.itemIds.filter((id) => catalogIds.has(id)),
+  }));
   const hidden = new Set([...saved.map(({ id }) => id), ...base.dismissedLooks, ...changes.dismissedLooks]);
   const recommended = await Promise.all(suggestLooks(items).map(async (look) => ({
     ...look, id: await recommendationId(look.itemIds),

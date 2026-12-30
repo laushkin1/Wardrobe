@@ -34,11 +34,11 @@ const catalogTypePatterns = {
     /пальто|тренч|\b(?:coats?|trench)\b/,
   ],
   bottoms: [
+    /(?:джинсов\p{L}* )?шорт|\b(?:(?:denim|cargo|jean)[ -]+)?shorts\b/u,
     /джинс|\bjeans\b/,
     /карго|\bcargo\b/,
     /джоггер|джогер|спортивн\p{L}* (?:брюк|штан)|\b(?:joggers?|track pants|sweatpants)\b/u,
     /брюк|штан|чинос|чінос|\b(?:trousers|pants|chinos)\b/,
-    /шорт|\bshorts\b/,
     /лег[іи]нс|лосин|\b(?:thermal tights|leggings)\b/,
   ],
   shoes: [
@@ -635,7 +635,8 @@ function importPage() {
 function importHistoryRow({ path, itemId, itemIds }) {
   if (!itemIds?.length) {
     const item = byId(itemId);
-    return `<li><a href="${itemHref(itemId)}">${sanitize(path)}</a><span>${item ? sanitize(itemName(item)) : ''}</span></li>`;
+    if (!item) return `<li><span>${sanitize(path)}</span></li>`;
+    return `<li><a href="${itemHref(item.id)}">${sanitize(path)}</a><span>${sanitize(itemName(item))}</span></li>`;
   }
   const links = lookItems(itemIds).map((item) => `<a href="${itemHref(item.id)}">${sanitize(itemName(item))}</a>`);
   return `<li><span>${sanitize(path)}</span><div class="import-history-items">${links.join('')}</div></li>`;

@@ -26,7 +26,6 @@ export const studioFronts = {
   "only-sons-loom-jeans": "/studio/only-sons-loom-jeans-front.jpg",
   "icono-navy-pants": "/studio/icono-navy-pants-front.jpg",
   "hm-black-slim-trousers": "/studio/hm-black-slim-trousers-front.jpg",
-  "ca-premium-slim-trousers": "/studio/ca-premium-slim-trousers-front.jpg",
   "hm-light-cargo": "/studio/hm-light-cargo-front.jpg",
   "ochre-utility-bag": "/studio/ochre-utility-bag-front.jpg",
   "black-vertical-sling": "/studio/black-vertical-sling-front.jpg",
@@ -89,7 +88,10 @@ export const studioFronts = {
   "purple-colorblock-windbreaker": "/studio/purple-colorblock-windbreaker-front.jpg",
   "fsbn-layered-butterfly-long-sleeve": "/studio/fsbn-layered-butterfly-long-sleeve-front.jpg",
   "uniqlo-heattech-ultra-warm-leggings": "/studio/uniqlo-heattech-ultra-warm-leggings-front.jpg",
-  "uniqlo-heattech-ultra-warm-turtleneck": "/studio/uniqlo-heattech-ultra-warm-turtleneck-front.jpg"
+  "uniqlo-heattech-ultra-warm-turtleneck": "/studio/uniqlo-heattech-ultra-warm-turtleneck-front.jpg",
+  "house-light-denim-cargo-shorts": "/studio/house-light-denim-cargo-shorts-front.jpg",
+  "fsbn-charcoal-drawstring-shorts": "/studio/fsbn-charcoal-drawstring-shorts-front.jpg",
+  "jack-jones-blue-denim-shorts": "/studio/jack-jones-blue-denim-shorts-front.jpg"
 };
 
 export const studioBacks = {
@@ -225,11 +227,6 @@ export const studioBacks = {
   },
   "hm-black-slim-trousers": {
     "src": "/studio/hm-black-slim-trousers-back.jpg",
-    "title": "Вид сзади",
-    "note": "Приблизительная визуализация"
-  },
-  "ca-premium-slim-trousers": {
-    "src": "/studio/ca-premium-slim-trousers-back.jpg",
     "title": "Вид сзади",
     "note": "Приблизительная визуализация"
   },
@@ -527,5 +524,20 @@ export const studioBacks = {
     "src": "/studio/uniqlo-heattech-ultra-warm-turtleneck-back.jpg",
     "title": "Вид сзади",
     "note": "Приблизительная визуализация"
+  },
+  "house-light-denim-cargo-shorts": {
+    "src": "/studio/house-light-denim-cargo-shorts-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
+  },
+  "fsbn-charcoal-drawstring-shorts": {
+    "src": "/studio/fsbn-charcoal-drawstring-shorts-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
+  },
+  "jack-jones-blue-denim-shorts": {
+    "src": "/studio/jack-jones-blue-denim-shorts-back.jpg",
+    "title": "Вид сзади",
+    "note": "Студийная визуализация"
   }
 };
